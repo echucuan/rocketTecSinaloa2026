@@ -1,0 +1,33 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "1e65d796-48a7-4d26-a036-449ddbacd19d",
+  "folio": "BETA-1-G503-E03-R1e65d796-48a7-4d26-a036-449ddbacd19d",
+  "campus": "Sinaloa",
+  "ventana": "BETA-1",
+  "creada": "2026-11-27T14:26:10.828Z",
+  "actualizada": "2026-11-27T15:44:07.023Z",
+  "datos": {
+    "grupo": "503",
+    "equipo": "03",
+    "fecha": "2026-11-25",
+    "hora": "11:00",
+    "version": "PLA AERO",
+    "masa": "46.5",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "1",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "Sí",
+    "altura": "69",
+    "modelo_sensor": "EST2246",
+    "observaciones": "Acelero de forma recta hasta 69 metros por encima de su punto de lanzamiento, luego se desplego el paracaídas y el cohete cayo dentro del campo. No hubo daños salvo quemaduras en el cuerpo del motor, el papel retardante funciono de manera exitosa.",
+    "explicacion": "Fue un lanzamiento controlado donde el despegue fue como se predijo en el modelo y el clima no influyó negativamente en el lanzamiento. El cohete estaba en el rango apropiado de estabilidad para poder tener un despegue lo más recto posible. El despliegue del paracaídas fue exitoso gracias al papel retardante que evitó que se quemara el paracaídas, utilizamos 2 trozos de 0.7 gramos, el trozo más próximo al motor terminó totalmente quemado pero el 2ndo trozo tenía muy poca quemadura.",
+    "mejora": "Intentar reducir aún más el peso para alcanzar una mayor altura reduciendo los papeles retardantes",
+    "nombre_equipo": "PROXIMA CENTAURI",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

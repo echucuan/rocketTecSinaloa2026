@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "d7536b69-67e9-4efc-aad1-cec9fa3a7276",
+  "folio": "BETA-2-G503-E04-Rd7536b69-67e9-4efc-aad1-cec9fa3a7276",
+  "campus": "Sinaloa",
+  "ventana": "BETA-2",
+  "creada": "2026-11-28T05:28:59.114Z",
+  "actualizada": "2026-11-28T07:19:29.991Z",
+  "datos": {
+    "grupo": "503",
+    "equipo": "04",
+    "fecha": "2026-11-27",
+    "hora": "09:54",
+    "version": "PLA AERO",
+    "masa": "44.6",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "1",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "El cohete despegó con una gran velocidad, lo que lo hizo alcanzar una altura considerablemente alta. Su trayectoria no fue del todo recta, pero en su mayoría y comienzo si lo fue, pues a medida que avanzaba, en caso que se desviará un poco, en el video tomado (disponible en teams en la carpeta Beta) se observa como va estabilizándose por sí solo. El paracaídas, cayo fuera del campo de futbol, cerca del campo de beisbol, no se alejó demasiado pero no cayó dentro del primero mencionado. Se recuperaron todas las partes del diseño, portamotor, aletas, ojiva, paracaídas y cuerpo, a excepción del papel retardante que se perdió a causa de la explosión. Sin embargo, al momento de querer extraer el motor quemado del portamotor, con ayuda del profesor Daniel Velducea, este se rompió porque, a causa del calor, quedó parcialmente pegado al portamotor, lo que lo hacía imposible de sacar sin romperlo. Pero en general, fue un lanzamiento exítoso en el despegue, proceso, caída y recuperación. ",
+    "explicacion": "La explicación de su funcionamiento adecuado fue el buen uso de la simulación, así como el respeto hacía los pesos y medidas ya que, antes de probarlo, como equipo nos aseguramos que todos los pesos y medidas fueran reales, y que la simulación arrojara un resultado favorable. Esto demostró que en centro de masa y centro de presión estaban donde el simulador indicaba, pues mostró una estabilidad favorable. Del mismo modo, las aletas cumplieron con lo establecido en el simulador, así como la ojiva y el paracaídas. En resumidas palabras, el hecho de asegurarnos antes de lanzar sin comprobar, ayudó a que el lanzamiento fuera exitoso.",
+    "mejora": "El cambio que haría fuera pegar correctamente el cuerpo del paracaídas al portamotor, para temas de estética, pero también por temas de seguridad para la ojiva, pues tenemos entendido que al no estar bien colocada, puede generar una expulsión no favorable de esta. Asimismo, probaría el paracaídas con un pequeño hoyo, para observar si cambia la velocidad al caer o la estabilidad con la que cae. ",
+    "nombre_equipo": "REGULUS",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

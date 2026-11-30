@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "89c102cc-efad-4357-87a5-6a27c7855715",
+  "folio": "BETA-2-G503-E01-R89c102cc-efad-4357-87a5-6a27c7855715",
+  "campus": "Sinaloa",
+  "ventana": "BETA-2",
+  "creada": "2026-11-27T20:26:22.755Z",
+  "actualizada": "2026-11-27T20:58:34.499Z",
+  "datos": {
+    "grupo": "503",
+    "equipo": "01",
+    "fecha": "2026-11-27",
+    "hora": "10:50",
+    "version": "PLA AERO",
+    "masa": "43.4",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "1",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "El cohete salio completamente derecho durante el todo el lanzamiento, corrigiendo su vuelo en cuanto se empezaba a desviar, una vez se dejo de propulsar paso aproximadamente un segundo en lo que se expulsaba la ojiva, durante este segundo el cohete tuvo una trayectoria de parabola. Una vez expulsada la ojiva, el paracaidas se abrio y bajo lentamente, desplazandose por la cancha de futbol. El cohete no recibio daño alguno, el papel retardante protegio correctamente el paracaidas.",
+    "explicacion": "El cohete se quedo estable durante todo el transcurso debido a que el centro de masa y el centro de presión tenían la distancia adecuada entre ellos, el paracaidas salio bien gracias a que se guardo correctamente dentro del cuerpo del cohete, y no se quemó por el papel retardante.",
+    "mejora": "Hacer el paracaidas más pequeño ya que durante el descenso bajo con una lentitud innesesaria, siendo que con uan velocidad un poco mayor la ojiva seguiría sin recibir daños. Esto con el proposito de reducir la masa total del cohete e intentar llegar más alto.",
+    "nombre_equipo": "IMPULSE-X",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "5151dc75-b5e1-4fb3-84c9-9e35d012e274",
+  "folio": "BETA-2-G504-E01-R5151dc75-b5e1-4fb3-84c9-9e35d012e274",
+  "campus": "Sinaloa",
+  "ventana": "BETA-2",
+  "creada": "2026-11-27T04:04:32.729Z",
+  "actualizada": "2026-11-28T22:43:35.397Z",
+  "datos": {
+    "grupo": "504",
+    "equipo": "01",
+    "fecha": "2026-11-27",
+    "hora": "12:00",
+    "version": "PLA AERO",
+    "masa": "43.6",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "2",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "Primero el cohete fue impulsado verticalmente por el motor hasta que el motor se quedó sin pólvora, aunque se siguió elevando hasta llegar a su apogeo (se estima que fue de 71.7m) donde su velocidad fue 0. Posteriormente el ocurrió la última explosion y fue desplegado el paracaídas el cual rápidamente se abrió y comenzó a detener la velocidad de caída de la ojiva hasta aterrizar correctamente en la cancha de futbol. Como comentario al revisar los materiales notamos que un alerón se rompió y el porta motor de PLA aero no se podrá reutilizar.",
+    "explicacion": "Pues el cohete no fue 100% vertical, sino que se inclinó muy poco hacia un lado, esto puede ser debido a nuestra ojiva improvisada que no estaba del todo derecha por lo que puede hacer que el cohete no fuera del todo derecho. Sobre el alerón roto, pues esto se explica porque al caer el cuerpo del cohete, impacto directamente con el alerón por lo que por la altura y la fuerza que tenía hizo que se rompiera. Todo lo demás funciono como lo esperado.",
+    "mejora": "Utilizaríamos la ojiva de PLA aero que fue lo único que falto, pero por lo demás el cohete siguió bien su trayectoria y su recuperación fue muy buena",
+    "nombre_equipo": "SPACE TEC",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

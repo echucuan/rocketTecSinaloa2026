@@ -125,6 +125,62 @@
     "trayectoria": "Se desvió lateralmente",
     "pagina": "publicadas/BETA-1-G502-E02-9FD9AB86-3451-499C-BF1F-D9B5BA14EDE6/index.html",
     "archivo_sha256": "7396598d0ec3fd82176a4350e8eb2d22177fc3d12b8ba9096fc98fbd04ed70f0"
+  },
+  {
+    "id": "1e65d796-48a7-4d26-a036-449ddbacd19d",
+    "ventana": "BETA-1",
+    "grupo": "503",
+    "equipo": "03",
+    "nombre": "PROXIMA CENTAURI",
+    "fecha": "2026-11-25",
+    "hora": "11:00",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-1-G503-E03-1E65D796-48A7-4D26-A036-449DDBACD19D/index.html",
+    "archivo_sha256": "9b7e5baeeef9f913f9a2810a5ed9310ccffd94eaa3d30d242a0ec1f9e7235493"
+  },
+  {
+    "id": "d7536b69-67e9-4efc-aad1-cec9fa3a7276",
+    "ventana": "BETA-2",
+    "grupo": "503",
+    "equipo": "04",
+    "nombre": "REGULUS",
+    "fecha": "2026-11-27",
+    "hora": "09:54",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-2-G503-E04-D7536B69-67E9-4EFC-AAD1-CEC9FA3A7276/index.html",
+    "archivo_sha256": "9f03e3781f19ddd0eb2cdad78f1f94181535b36040b13eaed9f9281cedc3ebfd"
+  },
+  {
+    "id": "89c102cc-efad-4357-87a5-6a27c7855715",
+    "ventana": "BETA-2",
+    "grupo": "503",
+    "equipo": "01",
+    "nombre": "IMPULSE-X",
+    "fecha": "2026-11-27",
+    "hora": "10:50",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-2-G503-E01-89C102CC-EFAD-4357-87A5-6A27C7855715/index.html",
+    "archivo_sha256": "a02cafe70bcae05bac99c49c5e098098e30c53f659e1444a3c5d80550778452e"
+  },
+  {
+    "id": "5151dc75-b5e1-4fb3-84c9-9e35d012e274",
+    "ventana": "BETA-2",
+    "grupo": "504",
+    "equipo": "01",
+    "nombre": "SPACE TEC",
+    "fecha": "2026-11-27",
+    "hora": "12:00",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-2-G504-E01-5151DC75-B5E1-4FB3-84C9-9E35D012E274/index.html",
+    "archivo_sha256": "c5ed3ebb06b9f12348465f562b1a3bb9c5e9efee6f66f5903208fb42012a0879"
   }
 ];
   root.ROCKET_FLIGHTS=registros;
