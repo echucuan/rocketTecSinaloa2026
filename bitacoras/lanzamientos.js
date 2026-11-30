@@ -1,7 +1,8 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const windows=window.ROCKET_WINDOWS||[];
-const records=window.ROCKET_FLIGHTS||[];
+let records = null;
+let registryFailed = false;
 for(const launch of windows){
   const option=document.createElement('option');option.value=launch.nombre;option.textContent=launch.nombre;$('window').append(option);
 }
@@ -17,13 +18,22 @@ function text(tag,content,className){
 }
 function render(){
   const selected=$('window').value,group=$('group').value;
-  const filtered=records.filter(record=>(!selected||record.ventana===selected)&&(!group||record.grupo===group));
-  filtered.sort((a,b)=>(b.fecha+'T'+b.hora).localeCompare(a.fecha+'T'+a.hora));
   $('title').textContent=selected?'Lanzamientos / '+selected:'Todos los lanzamientos';
   document.title=(selected||'Lanzamientos')+' · Bitácoras · Rocket Tec';
   $('back').href=selected?'../ventanas/'+encodeURIComponent(selected)+'.html':'../index.html';
   $('back').textContent=selected?'← Volver a '+selected:'← Volver a la pantalla principal';
   $('register').href=selected?'index.html?ventana='+encodeURIComponent(selected):'index.html';
+  if (records === null) {
+    $('empty').hidden = true;
+    $('records').replaceChildren();
+    $('count').textContent = registryFailed
+      ? 'No se pudo cargar el listado. Recarga la página para volver a intentarlo.'
+      : 'Cargando bitácoras…';
+    return;
+  }
+  const filtered = records.filter(record =>
+    (!selected || record.ventana === selected) && (!group || record.grupo === group));
+  filtered.sort((a, b) => (b.fecha + 'T' + b.hora).localeCompare(a.fecha + 'T' + a.hora));
   const examples=filtered.filter(record=>record.prueba).length,flights=filtered.length-examples;
   $('count').textContent=flights+' lanzamiento'+(flights===1?'':'s')+' publicado'+(flights===1?'':'s')+(examples?' · '+examples+' bitácora'+(examples===1?'':'s')+' de prueba':'');
   $('empty').hidden=filtered.length>0;
@@ -57,4 +67,16 @@ for(const id of ['window','group'])$(id).addEventListener('change',()=>{
   const search=params.toString();window.history.replaceState(null,'',window.location.pathname+(search?'?'+search:''));render();
 });
 window.addEventListener('popstate',()=>{readFilters();render();});
-readFilters();render();
+readFilters();
+render();
+
+const registry = document.createElement('script');
+registry.src = 'publicadas/registros.js?v=' + Date.now();
+function finishRegistryLoad() {
+  if (Array.isArray(window.ROCKET_FLIGHTS)) records = window.ROCKET_FLIGHTS;
+  else registryFailed = true;
+  render();
+}
+registry.addEventListener('load', finishRegistryLoad);
+registry.addEventListener('error', finishRegistryLoad);
+document.head.append(registry);
