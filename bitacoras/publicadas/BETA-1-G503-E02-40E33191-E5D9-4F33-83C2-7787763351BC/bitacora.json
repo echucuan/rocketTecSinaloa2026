@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "40e33191-e5d9-4f33-83c2-7787763351bc",
+  "folio": "BETA-1-G503-E02-R40e33191-e5d9-4f33-83c2-7787763351bc",
+  "campus": "Sinaloa",
+  "ventana": "BETA-1",
+  "creada": "2026-12-01T18:14:14.825Z",
+  "actualizada": "2026-12-01T18:44:33.924Z",
+  "datos": {
+    "grupo": "503",
+    "equipo": "02",
+    "fecha": "2026-11-25",
+    "hora": "09:45",
+    "version": "PLA AERO",
+    "masa": "48",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "4",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "El cohete presentó un vuelo parcialmente vertical durante el lanzamiento. El sistema de recuperación funcionó correctamente ya que el paracaídas se desplegó y permitió un descenso controlado, lo que evitó daños en la ojiva, que fue recuperada en buenas condiciones.",
+    "explicacion": "El lanzamiento tuvo una duración total de 18 segundos. El cohete alcanzó su altura máxima aproximadamente a los 5 segundos de vuelo. Despues, en el segundo 7, se desplegó el paracaídas iniciando el proceso de descenso. La ojiva tardó aproximadamente 6 segundos en llegar al suelo, donde fue recuperada en buenas condiciones.",
+    "mejora": "En el siguiente intento se realizarán modificaciones al diseño del cohete con el objetivo de mejorar su desempeño. Se sustituirá el paracaídas, se incorporarán 0.5 gramos de papel retardante y se utilizará una ojiva fabricada con PLA Aero.",
+    "nombre_equipo": "OSIRIS",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "467a0961-5256-44c8-a0ba-46dd6781d25b",
+  "folio": "BETA-2-G504-E04-R467a0961-5256-44c8-a0ba-46dd6781d25b",
+  "campus": "Sinaloa",
+  "ventana": "BETA-2",
+  "creada": "2026-12-01T21:28:43.857Z",
+  "actualizada": "2026-12-01T21:34:02.967Z",
+  "datos": {
+    "grupo": "504",
+    "equipo": "04",
+    "fecha": "2026-11-27",
+    "hora": "09:05",
+    "version": "PLA AERO",
+    "masa": "44",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "2",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "No se desplegó",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "El lanzamiento fue principalmente vertical, pero en la caída el paracaídas no se desplego, por lo tanto, cayó en caída libre, se recuperaron todas las piezas, pero el porta motor se quemó junto con la parte de arriba del paracaídas.",
+    "explicacion": "La rectitud del lanzamiento se debió al perfecto balance de las aletas y el viento, por otra parte, que el paracaídas no se desplegara lo explicamos con la forma en la que metimos el papel tratado, ya que lo doblamos para que según no tapara el cuerpo del cohete.",
+    "mejora": "No doblar el papel tratado, ya que al meterlo doblado hizo que el impulso en forma de aire y gases que daba al ultimo el motor, se metiera por los hoyos que dejo el papel doblado.\nLa próxima vez intentaremos con el papel en forma de bola para así el impulso pegue de lleno y salga disparado el paracaídas con la ojiva.",
+    "nombre_equipo": "ANDROMEDA IV",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.jpg"
+}

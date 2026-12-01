@@ -113,6 +113,20 @@
     "archivo_sha256": "6bdeab31120fa6f8e36bf0b5bdb859db7dd1f902c2c4d723849a61b61ef1569a"
   },
   {
+    "id": "40e33191-e5d9-4f33-83c2-7787763351bc",
+    "ventana": "BETA-1",
+    "grupo": "503",
+    "equipo": "02",
+    "nombre": "OSIRIS",
+    "fecha": "2026-11-25",
+    "hora": "09:45",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-1-G503-E02-40E33191-E5D9-4F33-83C2-7787763351BC/index.html",
+    "archivo_sha256": "915a3258a286c193a0a65f7402cc5003f662abc0ace9b2490deacbfb5c003928"
+  },
+  {
     "id": "9fd9ab86-3451-499c-bf1f-d9b5ba14ede6",
     "ventana": "BETA-1",
     "grupo": "502",
@@ -139,6 +153,20 @@
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-1-G503-E03-1E65D796-48A7-4D26-A036-449DDBACD19D/index.html",
     "archivo_sha256": "9b7e5baeeef9f913f9a2810a5ed9310ccffd94eaa3d30d242a0ec1f9e7235493"
+  },
+  {
+    "id": "467a0961-5256-44c8-a0ba-46dd6781d25b",
+    "ventana": "BETA-2",
+    "grupo": "504",
+    "equipo": "04",
+    "nombre": "ANDROMEDA IV",
+    "fecha": "2026-11-27",
+    "hora": "09:05",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-2-G504-E04-467A0961-5256-44C8-A0BA-46DD6781D25B/index.html",
+    "archivo_sha256": "3d139dc1809bce923fe2f97fb3bec6002caf61220f4d300adfbc12545a81f3b8"
   },
   {
     "id": "d7536b69-67e9-4efc-aad1-cec9fa3a7276",
