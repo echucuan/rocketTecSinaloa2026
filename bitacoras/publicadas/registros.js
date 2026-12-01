@@ -181,6 +181,20 @@
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-2-G504-E01-5151DC75-B5E1-4FB3-84C9-9E35D012E274/index.html",
     "archivo_sha256": "c5ed3ebb06b9f12348465f562b1a3bb9c5e9efee6f66f5903208fb42012a0879"
+  },
+  {
+    "id": "a60da5f8-1ccc-4f9a-a589-592b10cd0ea3",
+    "ventana": "BETA-3",
+    "grupo": "502",
+    "equipo": "03",
+    "nombre": "HAIL MARY",
+    "fecha": "2026-12-01",
+    "hora": "09:58",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-3-G502-E03-A60DA5F8-1CCC-4F9A-A589-592B10CD0EA3/index.html",
+    "archivo_sha256": "1445c27c6cc8feda02b8592a84e993dfac1eb6583383bd4007e8206e3be3db86"
   }
 ];
   root.ROCKET_FLIGHTS=registros;

@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "a60da5f8-1ccc-4f9a-a589-592b10cd0ea3",
+  "folio": "BETA-3-G502-E03-Ra60da5f8-1ccc-4f9a-a589-592b10cd0ea3",
+  "campus": "Sinaloa",
+  "ventana": "BETA-3",
+  "creada": "2026-12-01T17:44:46.703Z",
+  "actualizada": "2026-12-01T17:58:19.219Z",
+  "datos": {
+    "grupo": "502",
+    "equipo": "03",
+    "fecha": "2026-12-01",
+    "hora": "09:58",
+    "version": "PLA AERO",
+    "masa": "34.6",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "1",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "El cohete salió verticalmente y corrigió su movimiento para mantenerse vertical, después de poco tiempo, antes de llegar al punto máximo se eyectó el paracaidas de forma éxitosa. El paracaídas se abrió tras un momento y tuvo un descenso lento presentando oscilaciones. No se presentaron daños al cohete y es completamente reutilizable.",
+    "explicacion": "El centro de presión permitió que el lanzamiento fuera principalmente vertical y con un viento rápido se desplazó la ojiva con el paracaídas lateralmente. Además, el retardo en abrirse el paracaídas se debió a la forma en la que se metió el paracaídas al cuerpo.",
+    "mejora": "Se asegurará completamente la guía para evitar que se desvíe el cohete al salir. ",
+    "nombre_equipo": "HAIL MARY",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}
