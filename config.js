@@ -11,7 +11,8 @@ window.ROCKET_WINDOWS = [
   {nombre:'ALFA-5', inicio:'2026-11-13T10:30:00-07:00', fin:'2026-11-13T11:30:00-07:00', estado:'programada', motivo:'', qr:'assets/qr-ALFA-5.png', pagina:'https://echucuan.github.io/rocketTecSinaloa2026/ventanas/ALFA-5.html'},
   {nombre:'BETA-1', inicio:'2026-11-25T08:00:00-07:00', fin:'2026-11-25T12:00:00-07:00', estado:'programada', motivo:'', qr:'assets/qr-BETA-1.png', pagina:'https://echucuan.github.io/rocketTecSinaloa2026/ventanas/BETA-1.html'},
   {nombre:'BETA-2', inicio:'2026-11-27T08:00:00-07:00', fin:'2026-11-27T12:00:00-07:00', estado:'programada', motivo:'', qr:'assets/qr-BETA-2.png', pagina:'https://echucuan.github.io/rocketTecSinaloa2026/ventanas/BETA-2.html'},
-  {nombre:'BETA-3', inicio:'2026-12-01T08:00:00-07:00', fin:'2026-12-01T12:00:00-07:00', estado:'programada', motivo:'', qr:'assets/qr-BETA-3.png', pagina:'https://echucuan.github.io/rocketTecSinaloa2026/ventanas/BETA-3.html'}
+  {nombre:'BETA-3', inicio:'2026-12-01T08:00:00-07:00', fin:'2026-12-01T12:00:00-07:00', estado:'programada', motivo:'', qr:'assets/qr-BETA-3.png', pagina:'https://echucuan.github.io/rocketTecSinaloa2026/ventanas/BETA-3.html'},
+  {nombre:'GAMMA', inicio:'2026-12-02T08:00:00-07:00', fin:'2026-12-02T12:00:00-07:00', estado:'programada', motivo:'', qr:'assets/qr-GAMMA.png', pagina:'https://echucuan.github.io/rocketTecSinaloa2026/ventanas/GAMMA.html'}
 ];
 window.ROCKET_TEC = {
   etiqueta: 'NUESTRA MISIÓN',
