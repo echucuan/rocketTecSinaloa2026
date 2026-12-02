@@ -80,3 +80,13 @@ footer{min-height:62px;padding:16px 0;gap:20px;border-top:1px solid var(--edge);
 }
 @media(prefers-reduced-motion:reduce){.team-logo-gallery img,.gallery-pause{transition:none}}
 @media(min-width:1100px) and (min-height:680px) and (min-aspect-ratio:4/3){.hero{column-gap:clamp(16px,1.8vw,36px)}}
+
+.launch-agenda { flex: none; color: #d9ebff; text-underline-offset: .2em; }
+.launch-navigation button { flex-shrink: 0; }
+.launch-window[data-mission="gamma"] .launch-name { white-space: normal; overflow-wrap: anywhere; }
+.launch-window[data-mission="gamma"].is-closed .launch-clock { overflow-wrap: anywhere; }
+@media (max-width: 430px) {
+  .launch-navigation { gap: 6px; }
+  .launch-navigation button { width: 35px; }
+  .launch-agenda { font-size: 13px; }
+}

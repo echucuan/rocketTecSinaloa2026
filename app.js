@@ -36,8 +36,10 @@ document.addEventListener('fullscreenchange', () => {
 });
 showControls();
 
-// ALFA-1: horario de Sinaloa (UTC-7), independiente del huso del dispositivo.
+// Horario de Sinaloa (UTC-7), independiente del huso del dispositivo.
 const launchWindows = (window.ROCKET_WINDOWS || []).map(item => ({...item, start:Date.parse(item.inicio), end:Date.parse(item.fin)})).filter(item => Number.isFinite(item.start) && item.end > item.start).sort((a,b) => a.start-b.start);
+const gammaWindows = launchWindows.filter(item => item.nombre.startsWith('GAMMA-'));
+const earlierWindows = launchWindows.filter(item => !item.nombre.startsWith('GAMMA-'));
 const clockUnits = ['DÍAS','HORAS','MIN','SEG'];
 function nearestWindow(now = Date.now()) {
   const index = launchWindows.findIndex(item => item.end > now && !['cancelada','exitosa'].includes(item.estado));
@@ -71,22 +73,27 @@ function updateLaunchCountdown(now = Date.now()) {
   if (!panel || !status || !clock) return;
   if(now >= manualUntil) selectedWindow=nearestWindow(now);
   const launch = launchWindows[selectedWindow];
-  document.getElementById('launch-position').textContent = launch ? `${selectedWindow+1} / ${launchWindows.length} · ${launch.nombre}` : 'SIN VENTANAS';
+  const isGamma = gammaWindows.includes(launch);
+  const label = launch?.etiqueta || launch?.nombre;
+  document.getElementById('launch-position').textContent = isGamma
+    ? `GAMMA · ${gammaWindows.indexOf(launch)+1} / ${gammaWindows.length}`
+    : launch ? `${earlierWindows.indexOf(launch)+1} / ${earlierWindows.length} · ${label}` : 'SIN VENTANAS';
   document.getElementById('launch-prev').disabled = selectedWindow===0;
   document.getElementById('launch-next').disabled = selectedWindow>=launchWindows.length-1;
   if (!launch) { status.textContent = 'EN ESPERA DE PROGRAMACIÓN'; clock.replaceChildren(); return; }
+  panel.dataset.mission = isGamma ? 'gamma' : '';
   const launchStart = launch.start;
   const launchEnd = launch.end;
   const qrLink = document.getElementById('launch-qr');
   if (qrLink) {
     qrLink.hidden = launch.nombre !== 'ALFA-1' && !launch.qr;
     qrLink.href = launch.pagina || 'https://echucuan.github.io/rocketTecSinaloa2026/ventanas/ALFA-1.html';
-    qrLink.setAttribute('aria-label','Consultar ventana '+launch.nombre);
+    qrLink.setAttribute('aria-label','Consultar ventana '+label);
     qrLink.querySelector('img').src = launch.qr || 'assets/qr-ALFA-1.png';
-    qrLink.querySelector('img').alt = 'QR de la página de '+launch.nombre;
+    qrLink.querySelector('img').alt = 'QR de la página de '+label;
   }
-  panel.querySelector('.launch-code').textContent = launch.nombre;
-  panel.setAttribute('aria-label', 'Ventana de lanzamiento ' + launch.nombre);
+  panel.querySelector('.launch-code').textContent = label;
+  panel.setAttribute('aria-label', 'Ventana de lanzamiento ' + label);
   const dateFormat = new Intl.DateTimeFormat('es-MX',{timeZone:'America/Mazatlan',day:'numeric',month:'short',year:'numeric'});
   const timeFormat = new Intl.DateTimeFormat('es-MX',{timeZone:'America/Mazatlan',hour:'numeric',minute:'2-digit'});
   panel.querySelector('#launch-date').textContent = dateFormat.format(launchStart);
@@ -98,7 +105,7 @@ function updateLaunchCountdown(now = Date.now()) {
   if (launch.estado === 'cancelada' || launch.estado === 'exitosa') {
     const success = launch.estado === 'exitosa';
     status.textContent = success ? '✓ VENTANA EXITOSA' : '⊘ VENTANA CANCELADA';
-    clock.textContent = launch.nombre;
+    clock.textContent = label;
     clock.setAttribute('aria-label',status.textContent);
     panel.classList.add('is-closed');
     document.getElementById('mission-time-note').textContent = launch.motivo || 'Resultado registrado de esta ventana.';
@@ -115,7 +122,7 @@ function updateLaunchCountdown(now = Date.now()) {
       note.textContent = (atZero ? 'T = 0: la ventana abre ahora.' : 'T+: tiempo desde la apertura.') + ' Cierre en ' + remaining;
     } else note.textContent = 'T−: tiempo para abrir · T = 0: apertura · T+: tiempo desde la apertura';
   }
-  if (closed) { clock.textContent = launch.nombre + ' CERRADA'; clock.setAttribute('aria-label',launch.nombre+' cerrada'); return; }
+  if (closed) { clock.textContent = label + ' CERRADA'; clock.setAttribute('aria-label',label+' cerrada'); return; }
   const seconds = Math.max(0, open ? Math.floor((now-launchStart)/1000) : Math.ceil((launchStart-now)/1000));
   const values = [Math.floor(seconds/86400),Math.floor(seconds%86400/3600),Math.floor(seconds%3600/60),seconds%60];
   if (!clock.querySelector('.clock-unit')) {

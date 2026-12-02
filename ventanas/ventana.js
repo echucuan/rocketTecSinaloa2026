@@ -62,4 +62,4 @@ async function loadWeather() {
     statusLine.textContent = 'Consulta actualizada: '+new Intl.DateTimeFormat('es-MX',{timeZone:'America/Mazatlan',dateStyle:'short',timeStyle:'short'}).format(new Date())+' · Hora de Sinaloa';
   } catch { statusLine.textContent = 'No se pudo consultar el pronóstico. Recarga la página o consulta el mapa meteorológico inferior.'; }
 }
-loadWeather();
+if (statusLine) loadWeather();

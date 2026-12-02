@@ -1,0 +1,60 @@
+.gamma-agenda-title {
+  font-size: clamp(2rem, 6vw, 3.25rem);
+}
+.gamma-agenda {
+  width: 100%;
+  margin-top: 1.75rem;
+  border: 1px solid #294d75;
+  border-collapse: collapse;
+  background: #081e3c;
+}
+.gamma-agenda th,
+.gamma-agenda td {
+  padding: .8rem clamp(.65rem, 2vw, 1.35rem);
+  border-bottom: 1px solid #294d75;
+  text-align: left;
+  vertical-align: top;
+}
+.gamma-agenda th {
+  color: #b8cce4;
+  background: #102d50;
+  font-weight: 700;
+}
+.gamma-agenda td:first-child {
+  overflow-wrap: anywhere;
+}
+.gamma-agenda td:last-child {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.gamma-agenda td span {
+  display: block;
+  margin-top: .2rem;
+  color: #b8cce4;
+  font-size: .875rem;
+}
+.gamma-mission .mission-title h1 {
+  font-size: clamp(2rem, 4.3vw, 3.75rem);
+  overflow-wrap: anywhere;
+  line-height: 1.07;
+}
+.gamma-mission .eyebrow {
+  font-size: .9rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.gamma-mission .mission-logo img {
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+.gamma-facts {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.gamma-facts .bitacora-actions {
+  margin-top: 1rem;
+}
+@media (max-width: 650px) {
+  .gamma-facts {
+    grid-template-columns: 1fr;
+  }
+}
