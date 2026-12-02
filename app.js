@@ -37,12 +37,7 @@ document.addEventListener('fullscreenchange', () => {
 showControls();
 
 // ALFA-1: horario de Sinaloa (UTC-7), independiente del huso del dispositivo.
-const launchWindows = (window.ROCKET_WINDOWS || []).map(item => ({...item, start:Date.parse(item.inicio), end:Date.parse(item.fin)})).filter(item => item.estado === 'pendiente' ? /^\d{4}-\d{2}-\d{2}$/.test(item.fecha) : Number.isFinite(item.start) && item.end > item.start)
-  .sort((a,b) => windowDate(a)-windowDate(b));
-
-function windowDate(item) {
-  return item.estado === 'pendiente' ? Date.parse(item.fecha+'T00:00:00-07:00') : item.start;
-}
+const launchWindows = (window.ROCKET_WINDOWS || []).map(item => ({...item, start:Date.parse(item.inicio), end:Date.parse(item.fin)})).filter(item => Number.isFinite(item.start) && item.end > item.start).sort((a,b) => a.start-b.start);
 const clockUnits = ['DÍAS','HORAS','MIN','SEG'];
 function nearestWindow(now = Date.now()) {
   const index = launchWindows.findIndex(item => item.end > now && !['cancelada','exitosa'].includes(item.estado));
@@ -94,16 +89,7 @@ function updateLaunchCountdown(now = Date.now()) {
   panel.setAttribute('aria-label', 'Ventana de lanzamiento ' + launch.nombre);
   const dateFormat = new Intl.DateTimeFormat('es-MX',{timeZone:'America/Mazatlan',day:'numeric',month:'short',year:'numeric'});
   const timeFormat = new Intl.DateTimeFormat('es-MX',{timeZone:'America/Mazatlan',hour:'numeric',minute:'2-digit'});
-  panel.querySelector('#launch-date').textContent = dateFormat.format(windowDate(launch));
-  if (launch.estado === 'pendiente') {
-    panel.querySelector('#launch-time').textContent = 'Por confirmar';
-    panel.classList.remove('is-open','is-closed');
-    status.textContent = 'HORARIO POR CONFIRMAR';
-    clock.textContent = launch.nombre;
-    clock.setAttribute('aria-label',launch.nombre);
-    document.getElementById('mission-time-note').textContent = 'Consulta la ficha de la ventana.';
-    return;
-  }
+  panel.querySelector('#launch-date').textContent = dateFormat.format(launchStart);
   panel.querySelector('#launch-time').textContent = `${timeFormat.format(launchStart)} - ${timeFormat.format(launchEnd)}`;
   const open = now >= launchStart && now < launchEnd;
   const closed = now >= launchEnd;

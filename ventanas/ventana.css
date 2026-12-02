@@ -33,29 +33,3 @@
 .bitacora-actions .bitacora-primary{display:inline-block;padding:11px 13px;border:1px solid #79baff;color:#fff;background:#103c70;text-decoration:none;border-radius:3px}.bitacora-primary:hover{background:#1b528c}
 @media(max-width:1000px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.facts{grid-template-columns:1fr}.facts article{padding:22px}.bitacora-actions{gap:14px}}
-
-.mission-logo {
-  --mission-accent: #a9d8ff;
-  grid-column: -2 / -1;
-  flex-direction: column;
-  min-width: 0;
-  margin: 0;
-}
-.mission-logo--beta { --mission-accent: #83e7ba; }
-.mission-logo--gamma { --mission-accent: #ffda91; }
-.mission-logo figcaption {
-  width: min(100%, 13rem);
-  margin-top: .5rem;
-  padding: .45rem .25rem;
-  border: 1px solid var(--mission-accent);
-  border-radius: 4px;
-  background: #071b38;
-  color: var(--mission-accent);
-  font-size: clamp(1rem, 3vw, 1.65rem);
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-align: center;
-}
-@media (max-width: 750px) {
-  .mission-title + .mission-logo { grid-column: 1 / -1; }
-}
