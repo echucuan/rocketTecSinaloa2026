@@ -138,8 +138,16 @@
   letter-spacing: -.02em;
 }
 
+.airport-toolbar {
+  display: grid;
+  justify-items: end;
+  gap: .45rem;
+  max-width: 100%;
+}
+
 .airport-date {
-  margin: 0 0 .45rem;
+  margin: 0;
+  text-align: right;
   color: var(--quiet);
   font-size: clamp(.825rem, 1.2vw, 1.5rem);
 }
@@ -147,6 +155,7 @@
 .airport-controls {
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-end;
   gap: .45rem;
   font-size: clamp(.875rem, 1vw, 1.4rem);
 }
@@ -176,6 +185,7 @@
 }
 
 .airport-table thead th {
+  text-align: center;
   font-size: clamp(.85rem, 1.15vw, 1.6rem);
   color: #b5cce8;
   background: #102c50;
@@ -198,8 +208,6 @@
 
 .airport-table .airport-time {
   width: 34%;
-  padding-right: .45rem;
-  text-align: right;
   white-space: nowrap;
 }
 
@@ -228,6 +236,8 @@
 }
 
 .airport-table tbody .airport-time {
+  padding-right: .45rem;
+  text-align: right;
   font: 700 clamp(1rem, min(3vw, 5svh), 4.5rem)/1.05 ui-monospace, Consolas, monospace;
   color: var(--accent);
 }
@@ -386,7 +396,6 @@
 
   .airport-table .airport-time {
     width: 34.5%;
-    padding-right: .65vw;
   }
 
   .airport-table .airport-qr-cell {
@@ -395,6 +404,7 @@
   }
 
   .airport-table tbody .airport-time {
+    padding-right: .65vw;
     font-size: clamp(1.35rem, min(3.5vw, 6.75svh), 8.5rem);
   }
 

@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="grupos.css?v=20261113-1">
   <link rel="stylesheet" href="display.css?v=20261202-gamma">
   <script src="grupos.js?v=20261113-1" defer></script>
-  <link rel="stylesheet" href="aeropuerto.css?v=20261203-titulo">
+  <link rel="stylesheet" href="aeropuerto.css?v=20261203-fecha">
   <script src="aeropuerto.js?v=20261203-titulo" defer></script>
 </head>
 <body>
@@ -94,15 +94,15 @@
     </main>
     <main id="airport-board" class="airport-board" aria-labelledby="airport-group" hidden>
       <div class="airport-heading">
-        <div>
+        <h1 id="airport-group" tabindex="-1" aria-live="polite"></h1>
+        <div class="airport-toolbar">
           <p class="airport-date" id="airport-date"></p>
-          <h1 id="airport-group" tabindex="-1" aria-live="polite"></h1>
-        </div>
-        <div class="airport-controls" role="group" aria-label="Controles del tablero">
-          <button class="airport-control" id="airport-prev" type="button" aria-label="Grupo anterior">Anterior</button>
-          <button class="airport-control" id="airport-next" type="button" aria-label="Grupo siguiente">Siguiente</button>
-          <button class="airport-control" id="airport-pause" type="button">Pausar rotación</button>
-          <button class="airport-control airport-back" id="airport-close" type="button">Vista original</button>
+          <div class="airport-controls" role="group" aria-label="Controles del tablero">
+            <button class="airport-control" id="airport-prev" type="button" aria-label="Grupo anterior">Anterior</button>
+            <button class="airport-control" id="airport-next" type="button" aria-label="Grupo siguiente">Siguiente</button>
+            <button class="airport-control" id="airport-pause" type="button">Pausar rotación</button>
+            <button class="airport-control airport-back" id="airport-close" type="button">Vista original</button>
+          </div>
         </div>
       </div>
       <table class="airport-table" aria-label="Ventanas de lanzamiento del grupo">
