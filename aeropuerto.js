@@ -30,6 +30,12 @@
   const heading = document.getElementById('airport-group');
   const subtitle = document.getElementById('airport-date');
   const table = document.getElementById('airport-rows');
+  const brief = board.querySelector('.airport-brief');
+  const briefLabel = brief.querySelector('.airport-brief-label');
+  const briefTeam = brief.querySelector('.airport-brief-team');
+  const fullscreen = document.getElementById('fullscreen');
+  const fullscreenNext = fullscreen.nextSibling;
+  const controls = board.querySelector('.airport-controls');
   const timeZone = 'America/Mazatlan';
   const formatTime = new Intl.DateTimeFormat('es-MX', {timeZone, hour:'2-digit', minute:'2-digit', hourCycle:'h23'});
   const formatDate = new Intl.DateTimeFormat('es-MX', {timeZone, day:'numeric', month:'long', year:'numeric'});
@@ -49,7 +55,26 @@
   }
 
   function updateClocks(now = Date.now()) {
-    for (const {launch, row, clock} of activeRows) {
+    const upcoming = launches.filter(launch => launch.end > now &&
+      launch.estado !== 'cancelada' && launch.estado !== 'exitosa');
+    const current = upcoming.find(launch => launch.start <= now);
+    const next = upcoming.find(launch => launch.start > now);
+    const featured = current || next;
+    const briefKey = featured ? featured.nombre + (current ? '-open' : '-next') : 'closed';
+    if (brief.dataset.window !== briefKey) {
+      brief.dataset.window = briefKey;
+      brief.dataset.state = current ? 'open' : next ? 'next' : 'closed';
+      briefLabel.textContent = current ? 'Ventana abierta' : next ? 'Próxima ventana' : 'Jornada finalizada';
+      if (featured) {
+        const team = teams?.equipo(featured.group, featured.number);
+        const time = formatTime.format(current ? featured.end : featured.start);
+        briefTeam.textContent = (team?.nombre || 'Equipo ' + featured.number) + ' · G' + featured.group +
+          (current ? ' · cierre ' : ' · ') + time;
+      } else {
+        briefTeam.textContent = 'Ventanas programadas concluidas';
+      }
+    }
+    for (const {launch, row, clock, teamMeta} of activeRows) {
       let phase;
       let label;
       if (launch.estado === 'cancelada' || launch.estado === 'exitosa') {
@@ -69,6 +94,10 @@
         label = 'T+ ' + formatDuration(Math.floor((now - launch.start) / 1000));
       }
       if (row.dataset.phase !== phase) row.dataset.phase = phase;
+      const isNext = launch === next;
+      row.classList.toggle('airport-next-window', isNext);
+      const meta = 'Equipo ' + launch.number + (phase === 'open' ? ' · En ventana' : isNext ? ' · Próxima' : '');
+      if (teamMeta.textContent !== meta) teamMeta.textContent = meta;
       if (clock.textContent !== label) clock.textContent = label;
     }
   }
@@ -99,7 +128,9 @@
       const compactTime = document.createElement('span');
       compactTime.className = 'airport-compact-time';
       compactTime.textContent = slot;
-      identity.append(teamLink, compactTime);
+      const teamMeta = document.createElement('span');
+      teamMeta.className = 'airport-team-meta';
+      identity.append(teamMeta, teamLink, compactTime);
       teamLabel.append(logo, identity);
       teamCell.append(teamLabel);
 
@@ -126,7 +157,7 @@
 
       row.append(teamCell, scheduleCell, clock, qrCell);
       table.append(row);
-      return {launch, row, clock};
+      return {launch, row, clock, teamMeta};
     });
     updateClocks();
   }
@@ -148,7 +179,10 @@
     restartRotation();
   }
 
-  open.addEventListener('click', () => {
+  function showBoard() {
+    if (!board.hidden) return;
+    controls.append(fullscreen);
+    fullscreen.classList.replace('fullscreen', 'airport-control');
     home.hidden = true;
     board.hidden = false;
     page.classList.add('airport-active');
@@ -156,11 +190,20 @@
     restartRotation();
     clockTimer = setInterval(updateClocks, 1000);
     heading.focus();
-  });
+  }
+
+  open.addEventListener('click', showBoard);
 
   document.getElementById('airport-close').addEventListener('click', () => {
     clearInterval(rotationTimer);
     clearInterval(clockTimer);
+    document.body.insertBefore(fullscreen, fullscreenNext);
+    fullscreen.classList.replace('airport-control', 'fullscreen');
+    const url = new URL(location.href);
+    if (url.searchParams.get('vista') === 'tv') {
+      url.searchParams.delete('vista');
+      history.replaceState(null, '', url.href);
+    }
     board.hidden = true;
     page.classList.remove('airport-active');
     home.hidden = false;
@@ -176,4 +219,11 @@
   });
 
   open.hidden = false;
+  if (new URLSearchParams(location.search).get('vista') === 'tv') {
+    const now = Date.now();
+    const first = launches.find(launch => launch.end > now &&
+      launch.estado !== 'cancelada' && launch.estado !== 'exitosa');
+    if (first) pageIndex = pages.findIndex(([group]) => group === first.group);
+    showBoard();
+  }
 })();

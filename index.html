@@ -18,8 +18,8 @@
   <link rel="stylesheet" href="grupos.css?v=20261113-1">
   <link rel="stylesheet" href="display.css?v=20261202-gamma">
   <script src="grupos.js?v=20261113-1" defer></script>
-  <link rel="stylesheet" href="aeropuerto.css?v=20261203-fecha">
-  <script src="aeropuerto.js?v=20261203-titulo" defer></script>
+  <link rel="stylesheet" href="aeropuerto.css?v=20261203-tv75">
+  <script src="aeropuerto.js?v=20261203-tv75" defer></script>
 </head>
 <body>
   <div class="sky" aria-hidden="true"></div>
@@ -94,7 +94,14 @@
     </main>
     <main id="airport-board" class="airport-board" aria-labelledby="airport-group" hidden>
       <div class="airport-heading">
-        <h1 id="airport-group" tabindex="-1" aria-live="polite"></h1>
+        <div class="airport-group-title">
+          <p class="airport-kicker">Ventanas de lanzamiento</p>
+          <h1 id="airport-group" tabindex="-1" aria-live="polite"></h1>
+        </div>
+        <div class="airport-brief" aria-live="polite" aria-atomic="true">
+          <span class="airport-brief-label"></span>
+          <strong class="airport-brief-team"></strong>
+        </div>
         <div class="airport-toolbar">
           <p class="airport-date" id="airport-date"></p>
           <div class="airport-controls" role="group" aria-label="Controles del tablero">

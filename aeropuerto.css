@@ -92,9 +92,9 @@
 .airport-control {
   min-height: 2.5rem;
   padding: .5rem .8rem;
-  border: 1px solid #466e9b;
-  border-radius: 6px;
-  background: #0b284d;
+  border: 1px solid #48617b;
+  border-radius: .42em;
+  background: #102b46;
   color: #e6f1ff;
   font: inherit;
   line-height: 1.2;
@@ -125,14 +125,14 @@
 .airport-heading {
   display: flex;
   flex-wrap: wrap;
-  align-items: end;
+  align-items: center;
   justify-content: space-between;
   gap: .7rem 1.5rem;
 }
 
 #airport-group {
   margin: 0;
-  color: #f2f6fc;
+  color: #f5f9ff;
   font-size: clamp(2rem, min(5vw, 7svh), 6rem);
   line-height: 1.02;
   letter-spacing: -.02em;
@@ -171,9 +171,9 @@
   table-layout: fixed;
   border: 1px solid var(--edge);
   border-spacing: 0;
-  border-radius: 10px;
+  border-radius: clamp(.6rem, .75vw, 1.6rem);
   overflow: hidden;
-  background: #091d39;
+  background: #0e223b;
   font-variant-numeric: tabular-nums;
 }
 
@@ -187,12 +187,15 @@
 .airport-table thead th {
   text-align: center;
   font-size: clamp(.85rem, 1.15vw, 1.6rem);
-  color: #b5cce8;
-  background: #102c50;
+  color: #c4d5e9;
+  background: #1b3450;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
 }
 
 .airport-table tbody tr:nth-child(even) {
-  background: #0c2343;
+  background: #122941;
 }
 
 .airport-table tbody tr:last-child > * {
@@ -237,12 +240,12 @@
 
 .airport-table tbody .airport-time {
   padding-right: .45rem;
-  text-align: right;
+  text-align: center;
   font: 700 clamp(1rem, min(3vw, 5svh), 4.5rem)/1.05 ui-monospace, Consolas, monospace;
-  color: var(--accent);
+  color: #a1d2ff;
 }
 
-.airport-table tr[data-phase="open"] {
+.airport-table tbody tr[data-phase="open"] {
   background: #0e3447;
 }
 
@@ -279,15 +282,77 @@
   height: auto;
   aspect-ratio: 1;
   object-fit: contain;
-  background: #0e2b4d;
-  border-radius: 5px;
+  background: #10263b;
+  border: 1px solid #ffffff20;
+  border-radius: .22em;
 }
 
 .airport-compact-time {
   display: none;
 }
 
+.airport-kicker,
+.airport-team-meta,
+.airport-brief-label {
+  display: block;
+  margin: 0 0 .35em;
+  color: #aac2da;
+  font: 700 clamp(.8rem, 1vw, 2.3rem)/1.15 'Neue Haas Tec', Arial, sans-serif;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.airport-brief {
+  min-width: 0;
+  padding: .22em 0 .22em clamp(.75rem, 1vw, 2.2rem);
+  border-left: .22em solid currentColor;
+  color: #ffcd7e;
+}
+
+.airport-brief[data-state="open"] { color: #8ee7c3; }
+.airport-brief[data-state="closed"] { color: #b7c9dd; }
+.airport-brief-label { color: inherit; }
+.airport-brief-team {
+  display: block;
+  color: #f1f6fb;
+  font-size: clamp(1rem, 1.45vw, 3.4rem);
+  line-height: 1.17;
+}
+
+.airport-table tbody .airport-schedule { text-align: center; }
+.airport-table tbody tr.airport-next-window { background: #263143; }
+.airport-next-window > th { box-shadow: inset .28vw 0 #ffcd7e; }
+.airport-next-window .airport-team-meta,
+.airport-table .airport-next-window .airport-time { color: #ffcf87; }
+.airport-table tr[data-phase="open"] > th { box-shadow: inset .28vw 0 #8ee7c3; }
+.airport-table tr[data-phase="open"] .airport-team-meta { color: #8ee7c3; }
+
+.airport-controls .airport-control {
+  padding: .47em .68em;
+  min-height: 2.1em;
+}
+.airport-active a:focus-visible,
+.airport-active button:focus-visible {
+  outline: 3px solid #ffe4a9;
+  outline-offset: 2px;
+}
+.airport-active .airport-control:focus { background: #25415d; }
+
+@media (min-width: 1100px) {
+  .airport-heading {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 2.3vw;
+  }
+}
+
+@media (max-width: 1099px) {
+  .airport-toolbar { margin-left: auto; }
+}
+
 @media (max-width: 700px) {
+  .airport-brief { flex: 1 1 9rem; }
+  .airport-team-meta { font-size: .7rem; letter-spacing: .04em; }
   .airport-mission-title::before,
   .airport-mission-title::after {
     display: none;
@@ -351,7 +416,18 @@
   }
 }
 
-@media (min-width: 1100px) and (min-height: 680px) and (min-aspect-ratio: 4/3) {
+@media (min-width: 1100px) and (min-height: 520px) and (min-aspect-ratio: 4/3) {
+  .page.airport-active {
+    display: grid;
+    width: 93%;
+    height: 100vh;
+    height: 100svh;
+    min-height: 0;
+    grid-template-rows: 10% minmax(0, 1fr) 5%;
+  }
+  .airport-active .header { height: auto; }
+  .airport-active footer { min-height: 0; padding-block: 0; }
+
   #airport-board:not([hidden]) {
     display: grid;
     grid-template-rows: auto minmax(0, 1fr);
@@ -360,15 +436,15 @@
   }
 
   #airport-group {
-    font-size: clamp(2.5rem, min(5.5vw, 8svh), 11rem);
+    font-size: clamp(2.5rem, min(4.15vw, 7svh), 10rem);
   }
 
   .airport-date {
-    font-size: clamp(1rem, min(1.4vw, 2.5svh), 3.25rem);
+    font-size: clamp(1rem, min(1.25vw, 2.25svh), 3rem);
   }
 
   .airport-controls {
-    font-size: clamp(1rem, min(1.12vw, 2.3svh), 2.75rem);
+    font-size: clamp(.85rem, min(.98vw, 1.95svh), 2.3rem);
   }
 
   .airport-table {
@@ -383,11 +459,11 @@
 
   .airport-table thead th {
     height: 5.3svh;
-    font-size: clamp(1.15rem, min(1.45vw, 2.7svh), 3.25rem);
+    font-size: clamp(.95rem, min(1.15vw, 2.1svh), 2.8rem);
   }
 
   .airport-table .airport-schedule {
-    width: 20%;
+    width: 21%;
   }
 
   .airport-table tbody .airport-schedule {
@@ -395,7 +471,7 @@
   }
 
   .airport-table .airport-time {
-    width: 34.5%;
+    width: 31%;
   }
 
   .airport-table .airport-qr-cell {
@@ -405,7 +481,7 @@
 
   .airport-table tbody .airport-time {
     padding-right: .65vw;
-    font-size: clamp(1.35rem, min(3.5vw, 6.75svh), 8.5rem);
+    font-size: clamp(1.35rem, min(3.45vw, 6.5svh), 8.5rem);
   }
 
   .airport-table tr[data-phase="closed"] .airport-time {
@@ -413,10 +489,28 @@
   }
 
   .airport-team {
-    font-size: clamp(1.25rem, min(2.55vw, 5svh), 6rem);
+    font-size: clamp(1.25rem, min(2.15vw, 4.5svh), 6rem);
   }
 
   .airport-team img {
     width: clamp(3.25rem, min(6vw, 10.5svh), 16rem);
+  }
+}
+
+/* Navegadores de televisión con unidades de viewport clásicas. */
+@supports not (height: 100svh) {
+  @media (min-width: 1100px) and (min-height: 520px) and (min-aspect-ratio: 4/3) {
+    .airport-active .airport-brand { width: 8vh; }
+    .airport-mission-name { font-size: min(3.25vw, 6.2vh); }
+    #airport-board:not([hidden]) { gap: 1.5vh; padding: 1.6vh 0; }
+    #airport-group { font-size: min(4.15vw, 7vh); }
+    .airport-table { --airport-qr-size: min(5.85vw, 10.1vh); }
+    .airport-table th, .airport-table td { padding-block: .75vh; }
+    .airport-table thead th { height: 5.3vh; }
+    .airport-team { font-size: min(2.15vw, 4.5vh); }
+    .airport-team img { width: min(6vw, 10.5vh); }
+    .airport-table tbody .airport-schedule { font-size: min(2vw, 3.7vh); }
+    .airport-table tbody .airport-time { font-size: min(3.45vw, 6.5vh); }
+    .airport-table tr[data-phase="closed"] .airport-time { font-size: min(2.3vw, 4.4vh); }
   }
 }
