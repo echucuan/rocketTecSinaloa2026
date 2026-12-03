@@ -18,8 +18,8 @@
   <link rel="stylesheet" href="grupos.css?v=20261113-1">
   <link rel="stylesheet" href="display.css?v=20261202-gamma">
   <script src="grupos.js?v=20261113-1" defer></script>
-  <link rel="stylesheet" href="aeropuerto.css?v=20261203-tv">
-  <script src="aeropuerto.js?v=20261203-tv" defer></script>
+  <link rel="stylesheet" href="aeropuerto.css?v=20261203-qr">
+  <script src="aeropuerto.js?v=20261203-qr" defer></script>
 </head>
 <body>
   <div class="sky" aria-hidden="true"></div>
@@ -93,15 +93,20 @@
           <h1 id="airport-group" tabindex="-1" aria-live="polite"></h1>
         </div>
         <div class="airport-controls" role="group" aria-label="Controles del tablero">
-          <button class="airport-control" id="airport-prev" type="button" aria-label="Salón anterior">Anterior</button>
-          <button class="airport-control" id="airport-next" type="button" aria-label="Salón siguiente">Siguiente</button>
+          <button class="airport-control" id="airport-prev" type="button" aria-label="Grupo anterior">Anterior</button>
+          <button class="airport-control" id="airport-next" type="button" aria-label="Grupo siguiente">Siguiente</button>
           <button class="airport-control" id="airport-pause" type="button">Pausar rotación</button>
           <button class="airport-control airport-back" id="airport-close" type="button">Vista original</button>
         </div>
       </div>
-      <table class="airport-table" aria-label="Ventanas de lanzamiento del salón">
+      <table class="airport-table" aria-label="Ventanas de lanzamiento del grupo">
         <thead>
-          <tr><th scope="col">Equipo</th><th scope="col" class="airport-schedule">Horario</th><th scope="col" class="airport-time">Contador</th></tr>
+          <tr>
+            <th scope="col">Equipo</th>
+            <th scope="col" class="airport-schedule">Horario</th>
+            <th scope="col" class="airport-time">Contador</th>
+            <th scope="col" class="airport-qr-cell" aria-label="Código QR"></th>
+          </tr>
         </thead>
         <tbody id="airport-rows"></tbody>
       </table>

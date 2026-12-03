@@ -25,6 +25,8 @@
   const home = document.getElementById('mission-home');
   const board = document.getElementById('airport-board');
   const page = board.parentElement;
+  const institution = page.querySelector('.institution');
+  const originalInstitution = institution.textContent;
   const open = document.getElementById('airport-open');
   const pause = document.getElementById('airport-pause');
   const heading = document.getElementById('airport-group');
@@ -75,8 +77,8 @@
 
   function renderGroup() {
     const [group, flights] = pages[pageIndex];
-    heading.textContent = 'Salón ' + group;
-    subtitle.textContent = 'GAMMA · ' + formatDate.format(flights[0].start) + ' · Hora de Sinaloa';
+    heading.textContent = 'Grupo ' + group;
+    subtitle.textContent = formatDate.format(flights[0].start) + ' · Hora de Sinaloa';
     table.replaceChildren();
     activeRows = flights.map(launch => {
       const team = teams?.equipo(group, launch.number);
@@ -108,7 +110,23 @@
       scheduleCell.textContent = slot;
       const clock = document.createElement('td');
       clock.className = 'airport-time';
-      row.append(teamCell, scheduleCell, clock);
+      const qrCell = document.createElement('td');
+      qrCell.className = 'airport-qr-cell';
+      if (launch.qr) {
+        const qrLink = document.createElement('a');
+        qrLink.className = 'airport-qr';
+        qrLink.href = teamLink.href;
+        qrLink.setAttribute('aria-label', 'Abrir ficha de ' + teamLink.textContent);
+        const qr = document.createElement('img');
+        qr.src = launch.qr;
+        qr.alt = '';
+        qr.width = 96;
+        qr.height = 96;
+        qrLink.append(qr);
+        qrCell.append(qrLink);
+      }
+
+      row.append(teamCell, scheduleCell, clock, qrCell);
       table.append(row);
       return {launch, row, clock};
     });
@@ -136,6 +154,7 @@
     home.hidden = true;
     board.hidden = false;
     page.classList.add('airport-active');
+    institution.textContent = 'Misión GAMMA';
     renderGroup();
     restartRotation();
     clockTimer = setInterval(updateClocks, 1000);
@@ -147,6 +166,7 @@
     clearInterval(clockTimer);
     board.hidden = true;
     page.classList.remove('airport-active');
+    institution.textContent = originalInstitution;
     home.hidden = false;
     open.focus();
   });
