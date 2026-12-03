@@ -25,8 +25,6 @@
   const home = document.getElementById('mission-home');
   const board = document.getElementById('airport-board');
   const page = board.parentElement;
-  const institution = page.querySelector('.institution');
-  const originalInstitution = institution.textContent;
   const open = document.getElementById('airport-open');
   const pause = document.getElementById('airport-pause');
   const heading = document.getElementById('airport-group');
@@ -154,7 +152,6 @@
     home.hidden = true;
     board.hidden = false;
     page.classList.add('airport-active');
-    institution.textContent = 'Misión GAMMA';
     renderGroup();
     restartRotation();
     clockTimer = setInterval(updateClocks, 1000);
@@ -166,7 +163,6 @@
     clearInterval(clockTimer);
     board.hidden = true;
     page.classList.remove('airport-active');
-    institution.textContent = originalInstitution;
     home.hidden = false;
     open.focus();
   });

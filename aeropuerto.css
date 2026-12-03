@@ -4,7 +4,8 @@
   display: none;
 }
 
-.airport-brand {
+.airport-brand,
+.airport-mission-title {
   display: none;
 }
 
@@ -26,11 +27,56 @@
 }
 
 .airport-active .institution {
-  max-width: none;
-  color: #ecf4ff;
-  font-size: clamp(1.375rem, 1.72vw, 3.65rem);
-  font-weight: 700;
+  display: none;
+}
+
+.airport-active .airport-mission-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(.5rem, 1.15vw, 2rem);
+  min-width: 0;
   text-align: center;
+}
+
+.airport-mission-title::before,
+.airport-mission-title::after {
+  content: '';
+  flex: 0 1 clamp(1rem, 5.5vw, 9rem);
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--accent));
+}
+
+.airport-mission-title::after {
+  transform: scaleX(-1);
+}
+
+.airport-mission-wordmark {
+  display: grid;
+  justify-items: center;
+  gap: .35svh;
+}
+
+.airport-mission-label,
+.airport-mission-name {
+  font-weight: 700;
+  line-height: 1;
+}
+
+.airport-mission-label {
+  color: #a8ccef;
+  font-size: clamp(.65rem, min(1vw, 1.8svh), 2.25rem);
+  letter-spacing: .25em;
+  text-indent: .25em;
+  text-transform: uppercase;
+}
+
+.airport-mission-name {
+  color: #eff8ff;
+  font-size: clamp(1.4rem, min(3.25vw, 6.2svh), 8.5rem);
+  letter-spacing: .12em;
+  text-indent: .12em;
+  text-shadow: 0 0 .55em #419cfa66;
 }
 
 .airport-active .airport-brand {
@@ -232,8 +278,13 @@
 }
 
 @media (max-width: 700px) {
-  .airport-active .institution {
-    font-size: clamp(.85rem, 3.7vw, 1.1rem);
+  .airport-mission-title::before,
+  .airport-mission-title::after {
+    display: none;
+  }
+
+  .airport-mission-name {
+    font-size: clamp(1.1rem, 5vw, 1.8rem);
   }
 
   .launch-navigation {
