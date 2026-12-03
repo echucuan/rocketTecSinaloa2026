@@ -13,7 +13,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Presentó giros u oscilaciones",
     "pagina": "publicadas/ALFA-1-G502-E03-70FEC2F9-D1EC-4920-BD55-493797C769DE/index.html",
-    "archivo_sha256": "12ee141870d0d60f8afa77c7f635b9f41d8e6892308a5a360efdd50c59631b7a"
+    "archivo_sha256": "12ee141870d0d60f8afa77c7f635b9f41d8e6892308a5a360efdd50c59631b7a",
+    "paracaidas": "No pude observarlo",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "1c72db17-75a2-4d00-b0ef-67e0873c7ff8",
@@ -27,7 +29,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Se desvió lateralmente",
     "pagina": "publicadas/ALFA-1-G501-E01-1C72DB17-75A2-4D00-B0EF-67E0873C7FF8/index.html",
-    "archivo_sha256": "acf4329854880273f6f84be2dfac5820c6b8fd4b9dd34427a55e901b277c4ebd"
+    "archivo_sha256": "acf4329854880273f6f84be2dfac5820c6b8fd4b9dd34427a55e901b277c4ebd",
+    "paracaidas": "No se desplegó",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "3af788b2-fff7-4c55-80be-d41f25411b10",
@@ -41,7 +45,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Presentó giros u oscilaciones",
     "pagina": "publicadas/ALFA-2-G501-E01-3AF788B2-FFF7-4C55-80BE-D41F25411B10/index.html",
-    "archivo_sha256": "c4d745397a6a787a132504831c35b3d4069d4b1fbf713950813d983714a83c4e"
+    "archivo_sha256": "c4d745397a6a787a132504831c35b3d4069d4b1fbf713950813d983714a83c4e",
+    "paracaidas": "No se desplegó",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "4395943e-c1db-4570-a7ac-2ef41fd751d5",
@@ -55,7 +61,10 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Se desvió lateralmente",
     "pagina": "publicadas/ALFA-2-G501-E05-4395943E-C1DB-4570-A7AC-2EF41FD751D5/index.html",
-    "archivo_sha256": "eade04bc89506da44b6faa58685f96d403d1beb78d06b641cebb08685dd04546"
+    "archivo_sha256": "eade04bc89506da44b6faa58685f96d403d1beb78d06b641cebb08685dd04546",
+    "paracaidas": "No se desplegó",
+    "recuperacion": "Recuperado completo",
+    "dano_paracaidas": "Quemaduras"
   },
   {
     "id": "51824a5e-ded6-4001-98fc-e2a9d9fe5641",
@@ -69,7 +78,10 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Se desvió lateralmente",
     "pagina": "publicadas/ALFA-3-G504-E02-51824A5E-DED6-4001-98FC-E2A9D9FE5641/index.html",
-    "archivo_sha256": "63d23229880fa596e8dcee99baf66903e3f54c9be816330646d21116483bd64f"
+    "archivo_sha256": "63d23229880fa596e8dcee99baf66903e3f54c9be816330646d21116483bd64f",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo",
+    "dano_paracaidas": "Quemaduras"
   },
   {
     "id": "934d2d1a-59d2-4cb0-988a-7aaf6690ac43",
@@ -83,7 +95,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Se desvió lateralmente",
     "pagina": "publicadas/ALFA-3-G504-E02-934D2D1A-59D2-4CB0-988A-7AAF6690AC43/index.html",
-    "archivo_sha256": "d07e69ee6bd0417b3d8306d5d87ab66d320fc1ae405004f8397c4115c076cf40"
+    "archivo_sha256": "d07e69ee6bd0417b3d8306d5d87ab66d320fc1ae405004f8397c4115c076cf40",
+    "paracaidas": "No se desplegó",
+    "recuperacion": "No recuperado"
   },
   {
     "id": "1412d874-2793-4e58-8578-7fb9d27747af",
@@ -97,7 +111,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Se desvió lateralmente",
     "pagina": "publicadas/ALFA-2-G504-E02-1412D874-2793-4E58-8578-7FB9D27747AF/index.html",
-    "archivo_sha256": "b3cfeea75319b79368f70db001f72f629427b8d0e41271a70d35c244bd0725e5"
+    "archivo_sha256": "b3cfeea75319b79368f70db001f72f629427b8d0e41271a70d35c244bd0725e5",
+    "paracaidas": "",
+    "recuperacion": "No recuperado"
   },
   {
     "id": "02f7179b-9be0-4896-9d7d-ba7760ecab84",
@@ -110,7 +126,9 @@
     "prueba": true,
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Se desvió lateralmente",
-    "pagina": "publicadas/ALFA-2-G502-E03-PRUEBA/index.html"
+    "pagina": "publicadas/ALFA-2-G502-E03-PRUEBA/index.html",
+    "paracaidas": "Se desplegó parcialmente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "b48d2aac-e5b0-42d7-800a-05324f683bf7",
@@ -124,7 +142,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Presentó giros u oscilaciones",
     "pagina": "publicadas/ALFA-4-G502-E03-B48D2AAC-E5B0-42D7-800A-05324F683BF7/index.html",
-    "archivo_sha256": "9e90b17d91e1f51bf473ffce9a58cf7c6e54a2e39c3a6decd9755241bc93ad8b"
+    "archivo_sha256": "9e90b17d91e1f51bf473ffce9a58cf7c6e54a2e39c3a6decd9755241bc93ad8b",
+    "paracaidas": "Se desplegó parcialmente",
+    "recuperacion": "No recuperado"
   },
   {
     "id": "7552446c-60e8-4ef0-95a3-d379fac1695b",
@@ -138,7 +158,10 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Presentó giros u oscilaciones",
     "pagina": "publicadas/ALFA-4-G503-E01-7552446C-60E8-4EF0-95A3-D379FAC1695B/index.html",
-    "archivo_sha256": "d32182eb6e901916ca135db4fc6dbde1dd9e0a387595182a1c11428d32e5934d"
+    "archivo_sha256": "d32182eb6e901916ca135db4fc6dbde1dd9e0a387595182a1c11428d32e5934d",
+    "paracaidas": "Se desplegó parcialmente",
+    "recuperacion": "Recuperado parcialmente",
+    "dano_paracaidas": "Quemaduras"
   },
   {
     "id": "aa8dcce8-0b7d-4532-b645-124cfbeeb200",
@@ -152,7 +175,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/ALFA-4-G503-E02-AA8DCCE8-0B7D-4532-B645-124CFBEEB200/index.html",
-    "archivo_sha256": "6b9e6cf1449699ba89f79505a72fddeb63b88ef706383c4509eb9ebc71f01f41"
+    "archivo_sha256": "6b9e6cf1449699ba89f79505a72fddeb63b88ef706383c4509eb9ebc71f01f41",
+    "paracaidas": "No se desplegó",
+    "recuperacion": "Recuperado parcialmente"
   },
   {
     "id": "80a5bd02-fab9-4e35-9938-c0578cb3d858",
@@ -166,7 +191,10 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Presentó giros u oscilaciones",
     "pagina": "publicadas/ALFA-4-G503-E04-80A5BD02-FAB9-4E35-9938-C0578CB3D858/index.html",
-    "archivo_sha256": "13c628747381711cca9197cbb4e7e0307b11e1d72f5be3a86b27a230395cfa06"
+    "archivo_sha256": "13c628747381711cca9197cbb4e7e0307b11e1d72f5be3a86b27a230395cfa06",
+    "paracaidas": "No se desplegó",
+    "recuperacion": "Recuperado parcialmente",
+    "dano_paracaidas": "Quemaduras"
   },
   {
     "id": "ac0c4a57-5c96-4627-8a99-57d77a28c673",
@@ -180,7 +208,10 @@
     "resultado": "Encendió, pero no salió de la base",
     "trayectoria": "Trayectoria no declarada",
     "pagina": "publicadas/ALFA-4-G503-E03-AC0C4A57-5C96-4627-8A99-57D77A28C673/index.html",
-    "archivo_sha256": "eae4f4a5a415caebecc950cd0e12a9ad4d2e97d662f909914ecd2c88ec4e604d"
+    "archivo_sha256": "eae4f4a5a415caebecc950cd0e12a9ad4d2e97d662f909914ecd2c88ec4e604d",
+    "paracaidas": "",
+    "recuperacion": "Recuperado completo",
+    "dano_paracaidas": "Quemaduras"
   },
   {
     "id": "320d1433-ca3f-48ea-b3ae-21cb3a1ee507",
@@ -194,7 +225,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Se desvió lateralmente",
     "pagina": "publicadas/ALFA-5-G502-E03-320D1433-CA3F-48EA-B3AE-21CB3A1EE507/index.html",
-    "archivo_sha256": "6bdeab31120fa6f8e36bf0b5bdb859db7dd1f902c2c4d723849a61b61ef1569a"
+    "archivo_sha256": "6bdeab31120fa6f8e36bf0b5bdb859db7dd1f902c2c4d723849a61b61ef1569a",
+    "paracaidas": "No pude observarlo",
+    "recuperacion": "Recuperado parcialmente"
   },
   {
     "id": "14b85c60-9bc8-4cbb-8d30-2b18cf9a0f66",
@@ -208,7 +241,10 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Presentó giros u oscilaciones",
     "pagina": "publicadas/ALFA-5-G502-E05-14B85C60-9BC8-4CBB-8D30-2B18CF9A0F66/index.html",
-    "archivo_sha256": "fbd7e0bc4fc6b38515514edbaa342e7960195d397904ffc56560dfaee78eb4f2"
+    "archivo_sha256": "fbd7e0bc4fc6b38515514edbaa342e7960195d397904ffc56560dfaee78eb4f2",
+    "paracaidas": "No se desplegó",
+    "recuperacion": "Recuperado parcialmente",
+    "dano_paracaidas": "Quemaduras"
   },
   {
     "id": "40e33191-e5d9-4f33-83c2-7787763351bc",
@@ -222,7 +258,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-1-G503-E02-40E33191-E5D9-4F33-83C2-7787763351BC/index.html",
-    "archivo_sha256": "915a3258a286c193a0a65f7402cc5003f662abc0ace9b2490deacbfb5c003928"
+    "archivo_sha256": "915a3258a286c193a0a65f7402cc5003f662abc0ace9b2490deacbfb5c003928",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "9fd9ab86-3451-499c-bf1f-d9b5ba14ede6",
@@ -236,7 +274,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Se desvió lateralmente",
     "pagina": "publicadas/BETA-1-G502-E02-9FD9AB86-3451-499C-BF1F-D9B5BA14EDE6/index.html",
-    "archivo_sha256": "7396598d0ec3fd82176a4350e8eb2d22177fc3d12b8ba9096fc98fbd04ed70f0"
+    "archivo_sha256": "7396598d0ec3fd82176a4350e8eb2d22177fc3d12b8ba9096fc98fbd04ed70f0",
+    "paracaidas": "No se desplegó",
+    "recuperacion": "No recuperado"
   },
   {
     "id": "1e65d796-48a7-4d26-a036-449ddbacd19d",
@@ -250,7 +290,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-1-G503-E03-1E65D796-48A7-4D26-A036-449DDBACD19D/index.html",
-    "archivo_sha256": "9b7e5baeeef9f913f9a2810a5ed9310ccffd94eaa3d30d242a0ec1f9e7235493"
+    "archivo_sha256": "9b7e5baeeef9f913f9a2810a5ed9310ccffd94eaa3d30d242a0ec1f9e7235493",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "3ff7023f-909a-4106-ad28-7841a70f8e01",
@@ -264,7 +306,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-2-G504-E02-3FF7023F-909A-4106-AD28-7841A70F8E01/index.html",
-    "archivo_sha256": "caca866490823626cca4688deb15885609fa5f735ba5e3bb47bad4f0429bebca"
+    "archivo_sha256": "caca866490823626cca4688deb15885609fa5f735ba5e3bb47bad4f0429bebca",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "467a0961-5256-44c8-a0ba-46dd6781d25b",
@@ -278,7 +322,10 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-2-G504-E04-467A0961-5256-44C8-A0BA-46DD6781D25B/index.html",
-    "archivo_sha256": "3d139dc1809bce923fe2f97fb3bec6002caf61220f4d300adfbc12545a81f3b8"
+    "archivo_sha256": "3d139dc1809bce923fe2f97fb3bec6002caf61220f4d300adfbc12545a81f3b8",
+    "paracaidas": "No se desplegó",
+    "recuperacion": "Recuperado completo",
+    "dano_paracaidas": "Quemaduras"
   },
   {
     "id": "d7536b69-67e9-4efc-aad1-cec9fa3a7276",
@@ -292,7 +339,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-2-G503-E04-D7536B69-67E9-4EFC-AAD1-CEC9FA3A7276/index.html",
-    "archivo_sha256": "9f03e3781f19ddd0eb2cdad78f1f94181535b36040b13eaed9f9281cedc3ebfd"
+    "archivo_sha256": "9f03e3781f19ddd0eb2cdad78f1f94181535b36040b13eaed9f9281cedc3ebfd",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "f5cab83c-21b3-4c23-9ae7-d14f5eb9e8af",
@@ -306,7 +355,10 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-2-G501-E02-F5CAB83C-21B3-4C23-9AE7-D14F5EB9E8AF/index.html",
-    "archivo_sha256": "562679b21a9bf5dd10491a78f3a6606921da7c010a955189c9f574889a0fae6a"
+    "archivo_sha256": "562679b21a9bf5dd10491a78f3a6606921da7c010a955189c9f574889a0fae6a",
+    "paracaidas": "Se desplegó parcialmente",
+    "recuperacion": "No recuperado",
+    "dano_paracaidas": "Quemaduras"
   },
   {
     "id": "89c102cc-efad-4357-87a5-6a27c7855715",
@@ -320,7 +372,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-2-G503-E01-89C102CC-EFAD-4357-87A5-6A27C7855715/index.html",
-    "archivo_sha256": "a02cafe70bcae05bac99c49c5e098098e30c53f659e1444a3c5d80550778452e"
+    "archivo_sha256": "a02cafe70bcae05bac99c49c5e098098e30c53f659e1444a3c5d80550778452e",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "6883c2d9-3357-4576-bd8f-6c9ee6ebdf82",
@@ -334,7 +388,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Trayectoria no declarada",
     "pagina": "publicadas/BETA-2-G501-E04-6883C2D9-3357-4576-BD8F-6C9EE6EBDF82/index.html",
-    "archivo_sha256": "9bc06a99f91bc2c64ffe2dcb40b76e858b772935d71edd115aafa16c81c20503"
+    "archivo_sha256": "9bc06a99f91bc2c64ffe2dcb40b76e858b772935d71edd115aafa16c81c20503",
+    "paracaidas": "No se desplegó",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "ed50cf44-0ba3-4144-bb59-5a23ad038853",
@@ -348,7 +404,10 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-2-G501-E05-ED50CF44-0BA3-4144-BB59-5A23AD038853/index.html",
-    "archivo_sha256": "c93f28e5fce5cf86f6bdd02eb118086c1c7f86c19fed2dac8b4403186aa3f5f2"
+    "archivo_sha256": "c93f28e5fce5cf86f6bdd02eb118086c1c7f86c19fed2dac8b4403186aa3f5f2",
+    "paracaidas": "Se desplegó parcialmente",
+    "recuperacion": "Recuperado completo",
+    "dano_paracaidas": "Quemaduras"
   },
   {
     "id": "5151dc75-b5e1-4fb3-84c9-9e35d012e274",
@@ -362,7 +421,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-2-G504-E01-5151DC75-B5E1-4FB3-84C9-9E35D012E274/index.html",
-    "archivo_sha256": "c5ed3ebb06b9f12348465f562b1a3bb9c5e9efee6f66f5903208fb42012a0879"
+    "archivo_sha256": "c5ed3ebb06b9f12348465f562b1a3bb9c5e9efee6f66f5903208fb42012a0879",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "08dc1a00-4105-4148-a0ac-29289ed942c4",
@@ -376,7 +437,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Presentó giros u oscilaciones",
     "pagina": "publicadas/BETA-2-G502-E01-08DC1A00-4105-4148-A0AC-29289ED942C4/index.html",
-    "archivo_sha256": "058b2bf375dbbd23b0354ad6bbbb433570723b45ee759a4aae6b533927aaa43e"
+    "archivo_sha256": "058b2bf375dbbd23b0354ad6bbbb433570723b45ee759a4aae6b533927aaa43e",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "04d1fdb7-0110-47af-a320-c30a5fc53806",
@@ -390,7 +453,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Se desvió lateralmente",
     "pagina": "publicadas/BETA-3-G504-E05-04D1FDB7-0110-47AF-A320-C30A5FC53806/index.html",
-    "archivo_sha256": "f81706dbef865a1b3a2120f56821e27bd583820c5e2f65148ceacf6cab380b8e"
+    "archivo_sha256": "f81706dbef865a1b3a2120f56821e27bd583820c5e2f65148ceacf6cab380b8e",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "a60da5f8-1ccc-4f9a-a589-592b10cd0ea3",
@@ -404,7 +469,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-3-G502-E03-A60DA5F8-1CCC-4F9A-A589-592B10CD0EA3/index.html",
-    "archivo_sha256": "1445c27c6cc8feda02b8592a84e993dfac1eb6583383bd4007e8206e3be3db86"
+    "archivo_sha256": "1445c27c6cc8feda02b8592a84e993dfac1eb6583383bd4007e8206e3be3db86",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "02f95db1-4950-44db-b0ef-5768a96cdc23",
@@ -418,7 +485,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-3-G501-E04-02F95DB1-4950-44DB-B0EF-5768A96CDC23/index.html",
-    "archivo_sha256": "d79c944ac5a9357e3b67c2715300b6e044edb76f0def5942fe32e9232903e1eb"
+    "archivo_sha256": "d79c944ac5a9357e3b67c2715300b6e044edb76f0def5942fe32e9232903e1eb",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "a7ada8a4-80c8-4ec9-8e5f-955fa3a1daad",
@@ -432,7 +501,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-3-G502-E05-A7ADA8A4-80C8-4EC9-8E5F-955FA3A1DAAD/index.html",
-    "archivo_sha256": "4e7f1f8f8df9da987ca453b993344d6e80f51eb10c71a463735dd75a844aa741"
+    "archivo_sha256": "4e7f1f8f8df9da987ca453b993344d6e80f51eb10c71a463735dd75a844aa741",
+    "paracaidas": "Se desplegó parcialmente",
+    "recuperacion": "Recuperado completo"
   },
   {
     "id": "62bbbce1-df0e-4470-9cdd-b45d51948eaa",
@@ -446,7 +517,9 @@
     "resultado": "Encendió y salió de la base",
     "trayectoria": "Se desvió lateralmente",
     "pagina": "publicadas/BETA-4-G504-E03-62BBBCE1-DF0E-4470-9CDD-B45D51948EAA/index.html",
-    "archivo_sha256": "ba89dcea19565e4389f20b6bc7c5c87eb4677bcba533b1ea8f863ea764a9ca8a"
+    "archivo_sha256": "ba89dcea19565e4389f20b6bc7c5c87eb4677bcba533b1ea8f863ea764a9ca8a",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo"
   }
 ];
   root.ROCKET_FLIGHTS=registros;

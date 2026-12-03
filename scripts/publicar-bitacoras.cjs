@@ -51,6 +51,7 @@ function makeEntry(item,folder){
     fecha:r.datos.fecha,hora:r.datos.hora,prueba:false,
     resultado:r.datos.resultado||'Resultado no declarado',
     trayectoria:r.datos.trayectoria||'Trayectoria no declarada',
+    paracaidas:r.datos.paracaidas||'',recuperacion:r.datos.recuperacion||'',dano_paracaidas:r.datos.dano_paracaidas||'',
     pagina:`publicadas/${folder}/index.html`,archivo_sha256:item.hash
   };
 }
