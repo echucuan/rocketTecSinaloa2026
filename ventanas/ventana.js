@@ -6,8 +6,9 @@ function updateMission(now = Date.now()) {
   const start = Date.parse(launch.inicio), end = Date.parse(launch.fin);
   const cancelled = launch.estado === 'cancelada';
   const success = launch.estado === 'exitosa';
-  const phase = cancelled ? 'cancelled' : success ? 'success' : now < start ? 'before' : now < start+1000 ? 'zero' : now < end ? 'open' : 'closed';
+  const phase = launch.estado === 'pendiente' ? 'pending' : cancelled ? 'cancelled' : success ? 'success' : now < start ? 'before' : now < start+1000 ? 'zero' : now < end ? 'open' : 'closed';
   const display = {
+    pending:['—','HORARIO POR DEFINIR',''],
     before:['T−','ANTES DE LA APERTURA','Tiempo restante para abrir la ventana'],
     zero:['T=0','APERTURA DE VENTANA','El tiempo de misión comienza ahora'],
     open:['T+','VENTANA ABIERTA','Tiempo transcurrido desde la apertura'],
@@ -62,4 +63,4 @@ async function loadWeather() {
     statusLine.textContent = 'Consulta actualizada: '+new Intl.DateTimeFormat('es-MX',{timeZone:'America/Mazatlan',dateStyle:'short',timeStyle:'short'}).format(new Date())+' · Hora de Sinaloa';
   } catch { statusLine.textContent = 'No se pudo consultar el pronóstico. Recarga la página o consulta el mapa meteorológico inferior.'; }
 }
-if (statusLine) loadWeather();
+if (statusLine && launch?.estado !== 'pendiente') loadWeather();

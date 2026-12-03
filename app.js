@@ -37,13 +37,19 @@ document.addEventListener('fullscreenchange', () => {
 showControls();
 
 // Horario de Sinaloa (UTC-7), independiente del huso del dispositivo.
-const launchWindows = (window.ROCKET_WINDOWS || []).map(item => ({...item, start:Date.parse(item.inicio), end:Date.parse(item.fin)})).filter(item => Number.isFinite(item.start) && item.end > item.start).sort((a,b) => a.start-b.start);
+const configuredWindows = window.ROCKET_WINDOWS || [];
+const pendingWindows = configuredWindows.filter(item => item.estado === 'pendiente');
+const scheduledWindows = configuredWindows.filter(item => item.estado !== 'pendiente')
+  .map(item => ({...item, start:Date.parse(item.inicio), end:Date.parse(item.fin)}))
+  .filter(item => Number.isFinite(item.start) && item.end > item.start)
+  .sort((a,b) => a.start-b.start);
+const launchWindows = [...scheduledWindows, ...pendingWindows];
 const gammaWindows = launchWindows.filter(item => item.nombre.startsWith('GAMMA-'));
 const earlierWindows = launchWindows.filter(item => !item.nombre.startsWith('GAMMA-'));
 const clockUnits = ['DÍAS','HORAS','MIN','SEG'];
 function nearestWindow(now = Date.now()) {
-  const index = launchWindows.findIndex(item => item.end > now && !['cancelada','exitosa'].includes(item.estado));
-  return index < 0 ? Math.max(0,launchWindows.length-1) : index;
+  const index = scheduledWindows.findIndex(item => item.end > now && !['cancelada','exitosa'].includes(item.estado));
+  return index < 0 ? Math.max(0,scheduledWindows.length-1) : index;
 }
 let selectedWindow = nearestWindow();
 let manualUntil = 0;
@@ -96,6 +102,17 @@ function updateLaunchCountdown(now = Date.now()) {
   panel.setAttribute('aria-label', 'Ventana de lanzamiento ' + label);
   const dateFormat = new Intl.DateTimeFormat('es-MX',{timeZone:'America/Mazatlan',day:'numeric',month:'short',year:'numeric'});
   const timeFormat = new Intl.DateTimeFormat('es-MX',{timeZone:'America/Mazatlan',hour:'numeric',minute:'2-digit'});
+  const note = document.getElementById('mission-time-note');
+  if (launch.estado === 'pendiente') {
+    panel.classList.remove('is-open', 'is-closed');
+    panel.querySelector('#launch-date').textContent = dateFormat.format(new Date(launch.fecha+'T12:00:00-07:00'));
+    panel.querySelector('#launch-time').textContent = 'Por definir';
+    status.textContent = '';
+    clock.replaceChildren();
+    clock.removeAttribute('aria-label');
+    if (note) note.textContent = 'Para equipos con lanzamientos pendientes.';
+    return;
+  }
   panel.querySelector('#launch-date').textContent = dateFormat.format(launchStart);
   panel.querySelector('#launch-time').textContent = `${timeFormat.format(launchStart)} - ${timeFormat.format(launchEnd)}`;
   const open = now >= launchStart && now < launchEnd;
@@ -111,7 +128,6 @@ function updateLaunchCountdown(now = Date.now()) {
     document.getElementById('mission-time-note').textContent = launch.motivo || 'Resultado registrado de esta ventana.';
     return;
   }
-  const note = document.getElementById('mission-time-note');
   const atZero = open && now - launchStart < 1000;
   status.textContent = closed ? 'VENTANA FINALIZADA' : atZero ? 'T = 0 · APERTURA DE VENTANA' : open ? 'VENTANA ABIERTA · TIEMPO TRANSCURRIDO' : '';
   if (note) {

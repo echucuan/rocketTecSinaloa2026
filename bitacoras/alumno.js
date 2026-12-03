@@ -56,7 +56,7 @@ try{const draft=JSON.parse(localStorage.getItem(draftKey)||localStorage.getItem(
 if(!id)id=newId();if(!created)created=new Date().toISOString();
 $('ventana').value=selectedWindow?.nombre||'';
 $('ventana').defaultValue=$('ventana').value;
-if(selectedWindow&&!restored)form.elements.fecha.value=selectedWindow.inicio.slice(0,10);
+if(selectedWindow&&!restored)form.elements.fecha.value=selectedWindow.fecha || selectedWindow.inicio.slice(0,10);
 branch();emailState();
 form.addEventListener('input',()=>{invalidate();branch();saveDraft();});
 form.addEventListener('change',()=>{invalidate();branch();saveDraft();});
@@ -94,7 +94,7 @@ form.addEventListener('submit',async event=>{
     const team=catalog.equipo(d.grupo,d.equipo);if(!team)throw Error('Selecciona un equipo del grupo indicado.');d.nombre_equipo=team.nombre;
     if(!Number.isFinite(actual)||actual>Date.now()+60000)throw Error('La fecha y hora del intento deben corresponder a un lanzamiento ya realizado.');
     if(photo&&!$('permission').checked)throw Error('Confirma la autorización de las personas de la foto o quítala para continuar.');
-    const w=currentWindow();if(actual<Date.parse(w.inicio)||actual>Date.parse(w.fin)){if(!confirm('La hora declarada está fuera del horario de esta ventana. ¿Confirmas que estos datos son correctos?'))return;}
+    const w=currentWindow();if(w.estado!=='pendiente'&&(actual<Date.parse(w.inicio)||actual>Date.parse(w.fin))){if(!confirm('La hora declarada está fuera del horario de esta ventana. ¿Confirmas que estos datos son correctos?'))return;}
     delete d.ventana;d.autorizacion_foto=photo?'Confirmada por quien elaboró la bitácora':'Sin fotografía';
     $('delivery-status').textContent='Preparando el ZIP con el logo de '+team.nombre+'…';
     const logo=await attachmentLogo(team);
