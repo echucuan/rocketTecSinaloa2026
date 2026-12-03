@@ -24,6 +24,7 @@
 
   const home = document.getElementById('mission-home');
   const board = document.getElementById('airport-board');
+  const page = board.parentElement;
   const open = document.getElementById('airport-open');
   const pause = document.getElementById('airport-pause');
   const heading = document.getElementById('airport-group');
@@ -134,6 +135,7 @@
   open.addEventListener('click', () => {
     home.hidden = true;
     board.hidden = false;
+    page.classList.add('airport-active');
     renderGroup();
     restartRotation();
     clockTimer = setInterval(updateClocks, 1000);
@@ -144,6 +146,7 @@
     clearInterval(rotationTimer);
     clearInterval(clockTimer);
     board.hidden = true;
+    page.classList.remove('airport-active');
     home.hidden = false;
     open.focus();
   });

@@ -4,6 +4,42 @@
   display: none;
 }
 
+.airport-brand {
+  display: none;
+}
+
+.airport-active > .header {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.35rem, 1vw, 1.5rem);
+}
+
+.airport-active .tec-brand {
+  min-width: 0;
+  justify-self: start;
+  padding-inline: 0;
+}
+
+.airport-active .tec-brand img {
+  display: block;
+  max-width: 100%;
+}
+
+.airport-active .institution {
+  max-width: none;
+  text-align: center;
+}
+
+.airport-active .airport-brand {
+  display: block;
+  justify-self: end;
+  width: clamp(2.5rem, 8.2svh, 11rem);
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
 .airport-control {
   min-height: 2.5rem;
   padding: .5rem .8rem;
@@ -167,6 +203,10 @@
 }
 
 @media (max-width: 700px) {
+  .airport-active .institution {
+    font-size: clamp(.8rem, 3.4vw, 1rem);
+  }
+
   .launch-navigation {
     flex-wrap: wrap;
   }
@@ -209,5 +249,68 @@
 
   .airport-team {
     font-size: .9rem;
+  }
+}
+
+@media (min-width: 1100px) and (min-height: 680px) and (min-aspect-ratio: 4/3) {
+  #airport-board:not([hidden]) {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 1.5svh;
+    padding: 1.6svh 0;
+  }
+
+  #airport-group {
+    font-size: clamp(2.5rem, min(5.5vw, 8svh), 11rem);
+  }
+
+  .airport-date {
+    font-size: clamp(1rem, min(1.4vw, 2.5svh), 3.25rem);
+  }
+
+  .airport-controls {
+    font-size: clamp(1rem, min(1.12vw, 2.3svh), 2.75rem);
+  }
+
+  .airport-table {
+    height: 100%;
+  }
+
+  .airport-table th,
+  .airport-table td {
+    padding-inline: 1.5vw;
+  }
+
+  .airport-table thead th {
+    height: 5.3svh;
+    font-size: clamp(1.15rem, min(1.45vw, 2.7svh), 3.25rem);
+  }
+
+  .airport-table .airport-schedule {
+    width: 20%;
+  }
+
+  .airport-table tbody .airport-schedule {
+    font-size: clamp(1.2rem, min(2vw, 3.7svh), 4.5rem);
+  }
+
+  .airport-table .airport-time {
+    width: 36%;
+  }
+
+  .airport-table tbody .airport-time {
+    font-size: clamp(1.35rem, min(3.5vw, 6.75svh), 8.5rem);
+  }
+
+  .airport-table tr[data-phase="closed"] .airport-time {
+    font-size: clamp(1rem, min(2.3vw, 4.4svh), 5.5rem);
+  }
+
+  .airport-team {
+    font-size: clamp(1.25rem, min(2.55vw, 5svh), 6rem);
+  }
+
+  .airport-team img {
+    width: clamp(3.25rem, min(6vw, 10.5svh), 16rem);
   }
 }
