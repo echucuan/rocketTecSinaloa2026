@@ -8,6 +8,8 @@ for(const launch of windows){
 }
 function readFilters(){
   const params=new URLSearchParams(window.location.search);
+  $('by-pattern').checked=params.get('vista')==='resultados';
+  $('chronological').checked=!$('by-pattern').checked;
   const selected=params.get('ventana')||'';
   $('window').value=windows.some(item=>item.nombre===selected)?selected:'';
   const group=params.get('grupo')||'';
@@ -69,6 +71,61 @@ function cell(label,value){
 }
 const dateFormat=new Intl.DateTimeFormat('es-MX',{day:'numeric',month:'long',year:'numeric',timeZone:'America/Mazatlan'});
 
+function teamIdentity(record,withDate=false){
+    const identity=text('div','','identity');
+    const team=window.ROCKET_CATALOG?.equipo(record.grupo,record.equipo);
+    const logo=document.createElement('img');
+    logo.src=team?'../'+team.logo:'../assets/rocket-tec-oficial.png';
+    logo.alt='';logo.width=56;logo.height=56;logo.loading='lazy';
+    const info=text('div','','team-info');
+    const link=text('a',record.nombre);
+    link.href=record.pagina;
+    link.className='flight-link';
+    link.setAttribute('aria-haspopup','dialog');
+    link.setAttribute('aria-label','Consultar bitácora de '+record.nombre+' en '+record.ventana+' a las '+record.hora);
+    const title=text('h3','');
+    title.append(link);
+    info.append(text('span',record.ventana+' · '+(withDate?record.fecha+' · ':'')+record.hora+' h','slot'),title,
+      text('span','Grupo '+record.grupo+' · Equipo '+record.equipo+(record.prueba?' · Prueba':''),'team'));
+    identity.append(logo,info);
+    return identity;
+}
+
+function phases(record,showDamage=false){
+  const chute=cell('Paracaídas',record.paracaidas);
+  if(record.dano_paracaidas==='Quemaduras')chute.append(statusLine('Quemaduras'));
+  else if(showDamage)chute.append(text('span',record.dano_paracaidas||'Daño sin registrar','damage-note'));
+  return [cell('Despegue',record.resultado),cell('Trayectoria',record.trayectoria),chute,cell('Recuperación',record.recuperacion)];
+}
+
+function renderPatterns(flights){
+  const groups=new Map();
+  for(const record of flights){
+    const key=JSON.stringify([record.resultado,record.trayectoria,record.paracaidas,
+      record.dano_paracaidas,record.recuperacion].map(value=>
+        !value || ['Resultado no declarado','Trayectoria no declarada','Recuperación no declarada'].includes(value)?'':value));
+    if(!groups.has(key))groups.set(key,[]);
+    groups.get(key).push(record);
+  }
+  for(const members of [...groups.values()].sort((a,b)=>b.length-a.length)){
+    const details=document.createElement('details');
+    details.className='pattern';
+    const summary=document.createElement('summary');
+    const qty=text('span','','frequency');
+    qty.append(text('strong',String(members.length)),text('span',members.length===1?'vuelo':'vuelos'));
+    summary.append(qty,...phases(members[0],true));
+    const list=text('ul','','members');
+    for(const member of members){
+      const item=document.createElement('li');
+      item.append(teamIdentity(member,true));
+      list.append(item);
+    }
+    details.append(summary,list);
+    $('patterns').append(details);
+  }
+  return groups.size;
+}
+
 function render(){
   const selected=$('window').value,group=$('group').value;
   $('title').textContent=selected?'Lanzamientos / '+selected:'Todos los lanzamientos';
@@ -84,52 +141,90 @@ function render(){
       : 'Cargando bitácoras…';
     return;
   }
-  const filtered = records.filter(record =>
+  const filtered = records.filter(record => /^publicadas\/[A-Z0-9-]+\/index\.html$/.test(record.pagina) &&
     (!selected || record.ventana === selected) && (!group || record.grupo === group));
   filtered.sort((a, b) => (b.fecha + 'T' + b.hora).localeCompare(a.fecha + 'T' + a.hora));
   const examples=filtered.filter(record=>record.prueba).length,flights=filtered.length-examples;
   $('count').textContent=flights+' lanzamiento'+(flights===1?'':'s')+' publicado'+(flights===1?'':'s')+(examples?' · '+examples+' bitácora'+(examples===1?'':'s')+' de prueba':'');
-  $('empty').hidden=filtered.length>0;
+  const grouped=$('by-pattern').checked;
+  const visible=grouped?filtered.filter(record=>!record.prueba):filtered;
+  $('empty').hidden=visible.length>0;
   $('empty-note').textContent='Las bitácoras'+(selected?' de '+selected:'')+(group?' del grupo '+group:'')+' aparecerán aquí después de que el profesor las revise y las incorpore al sitio.';
   $('all-windows').hidden=!selected&&!group;
+  $('all-windows').href=grouped?'lanzamientos.html?vista=resultados':'lanzamientos.html';
   $('records').replaceChildren();
-  $('board').hidden = filtered.length === 0;
+  $('patterns').replaceChildren();
+  $('patterns').hidden=!grouped || !visible.length;
+  $('board').hidden=grouped || !visible.length;
+  if(grouped){
+    const total=renderPatterns(visible);
+    $('count').textContent=flights+' '+(flights===1?'vuelo':'vuelos')+' · '+total+' '+(total===1?'patrón de vuelo':'patrones de vuelo');
+    return;
+  }
   let day='';
   for(const record of filtered){
-    // El catálogo contiene rutas locales del sitio, nunca URLs de entregas externas.
-    if(!/^publicadas\/[A-Z0-9-]+\/index\.html$/.test(record.pagina))continue;
     if(day!==record.fecha){
       day=record.fecha;
       $('records').append(text('h2',dateFormat.format(new Date(day+'T12:00:00-07:00')),'day'));
     }
     const row=text('article','','flight');
-    const identity=text('div','','identity');
-    const team=window.ROCKET_CATALOG?.equipo(record.grupo,record.equipo);
-    const logo=document.createElement('img');
-    logo.src=team?'../'+team.logo:'../assets/rocket-tec-oficial.png';
-    logo.alt='';logo.width=56;logo.height=56;logo.loading='lazy';
-    const info=text('div','','team-info');
-    const link=text('a',record.nombre);
-    link.href=record.pagina;
-    link.setAttribute('aria-label','Consultar bitácora de '+record.nombre+' en '+record.ventana+' a las '+record.hora);
-    const title=text('h3','');
-    title.append(link);
-    info.append(text('span',record.ventana+' · '+record.hora+' h','slot'),title,
-      text('span','Grupo '+record.grupo+' · Equipo '+record.equipo+(record.prueba?' · Prueba':''),'team'));
-    identity.append(logo,info);
-    const chute=cell('Paracaídas',record.paracaidas);
-    if(record.dano_paracaidas==='Quemaduras')chute.append(statusLine('Quemaduras'));
-    row.append(identity,cell('Despegue',record.resultado),cell('Trayectoria',record.trayectoria),
-      chute,cell('Recuperación',record.recuperacion));
+    row.append(teamIdentity(record),...phases(record));
     $('records').append(row);
   }
 }
 $('filters').addEventListener('submit',event=>event.preventDefault());
-for(const id of ['window','group'])$(id).addEventListener('change',()=>{
+for(const id of ['window','group','by-pattern','chronological'])$(id).addEventListener('change',()=>{
   const params=new URLSearchParams();if($('window').value)params.set('ventana',$('window').value);if($('group').value)params.set('grupo',$('group').value);
+  if($('by-pattern').checked)params.set('vista','resultados');
   const search=params.toString();window.history.replaceState(null,'',window.location.pathname+(search?'?'+search:''));render();
 });
 window.addEventListener('popstate',()=>{readFilters();render();});
+const detail=$('flight-detail');
+const frame=$('detail-frame');
+let detailTrigger=null;
+function closeDetail(){
+  if(detail.open)detail.close();
+}
+$('detail-close').addEventListener('click',closeDetail);
+detail.addEventListener('click',event=>{
+  if(event.target!==detail)return;
+  const bounds=detail.getBoundingClientRect();
+  if(event.clientX<bounds.left || event.clientX>bounds.right ||
+     event.clientY<bounds.top || event.clientY>bounds.bottom)closeDetail();
+});
+detail.addEventListener('close',()=>{
+  frame.removeAttribute('src');
+  document.body.classList.remove('detail-open');
+  if(detailTrigger?.isConnected)detailTrigger.focus({preventScroll:true});
+  detailTrigger=null;
+});
+frame.addEventListener('load',()=>{
+  const doc=frame.contentDocument;
+  if(!detail.open || !doc)return;
+  doc.addEventListener('keydown',event=>{
+    if(event.key==='Escape'){event.preventDefault();closeDetail();}
+  });
+  // La navegación de regreso de la ficha devuelve al tablero que la abrió.
+  doc.querySelector('nav a')?.addEventListener('click',event=>{
+    event.preventDefault();
+    closeDetail();
+  });
+});
+document.querySelector('main').addEventListener('click',event=>{
+  const item=event.target.closest('.flight, .members li');
+  const link=item?.querySelector('.flight-link');
+  if(!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ||
+     typeof detail.showModal!=='function')return;
+  event.preventDefault();
+  detailTrigger=link;
+  const label=link.getAttribute('aria-label').replace(/^Consultar bitácora de /,'');
+  $('detail-title').textContent=label;
+  frame.title='Bitácora de '+label;
+  frame.src=link.href;
+  detail.showModal();
+  document.body.classList.add('detail-open');
+});
+window.addEventListener('popstate',closeDetail);
 readFilters();
 render();
 
