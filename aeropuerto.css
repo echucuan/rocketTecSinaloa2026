@@ -1,0 +1,213 @@
+#mission-home[hidden],
+#airport-board[hidden],
+#airport-open[hidden] {
+  display: none;
+}
+
+.airport-control {
+  min-height: 2.5rem;
+  padding: .5rem .8rem;
+  border: 1px solid #466e9b;
+  border-radius: 6px;
+  background: #0b284d;
+  color: #e6f1ff;
+  font: inherit;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.airport-control:hover {
+  background: #163d68;
+}
+
+.launch-navigation #airport-open {
+  width: auto;
+  height: auto;
+  padding: .4rem .65rem;
+  font-size: inherit;
+  white-space: nowrap;
+}
+
+#airport-board {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  gap: clamp(.75rem, 2svh, 2rem);
+  padding: 1rem 0;
+}
+
+.airport-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: .7rem 1.5rem;
+}
+
+#airport-group {
+  margin: 0;
+  color: #f2f6fc;
+  font-size: clamp(2rem, min(5vw, 7svh), 6rem);
+  line-height: 1.02;
+  letter-spacing: -.02em;
+}
+
+.airport-date {
+  margin: 0 0 .45rem;
+  color: var(--quiet);
+  font-size: clamp(.825rem, 1.2vw, 1.5rem);
+}
+
+.airport-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  font-size: clamp(.875rem, 1vw, 1.4rem);
+}
+
+.airport-back {
+  background: #15395f;
+  border-color: var(--accent);
+}
+
+.airport-table {
+  width: 100%;
+  table-layout: fixed;
+  border: 1px solid var(--edge);
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #091d39;
+  font-variant-numeric: tabular-nums;
+}
+
+.airport-table th,
+.airport-table td {
+  padding: clamp(.35rem, .9svh, 1rem) clamp(.65rem, 2vw, 2.5rem);
+  border-bottom: 1px solid var(--edge);
+  text-align: left;
+}
+
+.airport-table thead th {
+  font-size: clamp(.85rem, 1.15vw, 1.6rem);
+  color: #b5cce8;
+  background: #102c50;
+}
+
+.airport-table tbody tr:nth-child(even) {
+  background: #0c2343;
+}
+
+.airport-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.airport-table .airport-schedule {
+  width: 23%;
+  color: #c8daef;
+  white-space: nowrap;
+  font-size: clamp(1rem, 1.6vw, 2rem);
+}
+
+.airport-table .airport-time {
+  width: 34%;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.airport-table tbody .airport-time {
+  font: 700 clamp(1rem, min(3vw, 5svh), 4.5rem)/1.05 ui-monospace, Consolas, monospace;
+  color: var(--accent);
+}
+
+.airport-table tr[data-phase="open"] {
+  background: #0e3447;
+}
+
+.airport-table tr[data-phase="open"] .airport-time {
+  color: #93f2ce;
+}
+
+.airport-table tr[data-phase="closed"] .airport-time {
+  color: #c1cfe0;
+  font: 700 clamp(.9rem, min(2vw, 4svh), 2.7rem)/1.1 'Neue Haas Tec', Arial, sans-serif;
+  white-space: normal;
+}
+
+.airport-team {
+  display: flex;
+  align-items: center;
+  gap: clamp(.5rem, 1.4vw, 1.75rem);
+  font-size: clamp(1rem, min(2vw, 4svh), 2.8rem);
+  line-height: 1.15;
+}
+
+.airport-team a {
+  overflow-wrap: anywhere;
+}
+
+.airport-team a:hover {
+  text-decoration: underline;
+}
+
+.airport-team img {
+  display: block;
+  flex: none;
+  width: clamp(2.25rem, min(5vw, 7svh), 6rem);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #0e2b4d;
+  border-radius: 5px;
+}
+
+.airport-compact-time {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .launch-navigation {
+    flex-wrap: wrap;
+  }
+
+  .airport-table .airport-schedule {
+    display: none;
+  }
+
+  .airport-table .airport-time {
+    width: 44%;
+  }
+
+  .airport-table tbody .airport-time {
+    font-size: clamp(.75rem, 3.5vw, 1.25rem);
+  }
+
+  .airport-compact-time {
+    display: block;
+    margin-top: .15rem;
+    color: var(--quiet);
+    font-size: .875rem;
+    font-weight: 400;
+  }
+}
+
+@media (max-width: 430px) {
+  #launch-position {
+    flex-basis: 100%;
+  }
+
+  #airport-board {
+    gap: .65rem;
+    padding: .5rem 0;
+  }
+
+  .airport-table th,
+  .airport-table td {
+    padding: .275rem .45rem;
+  }
+
+  .airport-team {
+    font-size: .9rem;
+  }
+}

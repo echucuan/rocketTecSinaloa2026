@@ -1,0 +1,160 @@
+(() => {
+  'use strict';
+
+  const teams = window.ROCKET_CATALOG;
+  const launches = [];
+  for (const windowInfo of window.ROCKET_WINDOWS || []) {
+    const match = /^GAMMA-(50[1-4])-(\d{2})$/.exec(windowInfo.nombre);
+    if (!match) continue;
+    const [, group, number] = match;
+    const start = Date.parse(windowInfo.inicio);
+    const end = Date.parse(windowInfo.fin);
+    if (!Number.isFinite(start) || !(end > start)) continue;
+    launches.push({...windowInfo, group, number, start, end});
+  }
+  launches.sort((a, b) => a.start - b.start);
+
+  const groups = new Map();
+  for (const launch of launches) {
+    if (!groups.has(launch.group)) groups.set(launch.group, []);
+    groups.get(launch.group).push(launch);
+  }
+  const pages = Array.from(groups.entries());
+  if (!pages.length) return;
+
+  const home = document.getElementById('mission-home');
+  const board = document.getElementById('airport-board');
+  const open = document.getElementById('airport-open');
+  const pause = document.getElementById('airport-pause');
+  const heading = document.getElementById('airport-group');
+  const subtitle = document.getElementById('airport-date');
+  const table = document.getElementById('airport-rows');
+  const timeZone = 'America/Mazatlan';
+  const formatTime = new Intl.DateTimeFormat('es-MX', {timeZone, hour:'2-digit', minute:'2-digit', hourCycle:'h23'});
+  const formatDate = new Intl.DateTimeFormat('es-MX', {timeZone, day:'numeric', month:'long', year:'numeric'});
+  const rotationDelay = 45000;
+
+  let pageIndex = 0;
+  let paused = false;
+  let rotationTimer;
+  let clockTimer;
+  let activeRows = [];
+
+  function formatDuration(seconds) {
+    const days = Math.floor(seconds / 86400);
+    const parts = [Math.floor(seconds % 86400 / 3600), Math.floor(seconds % 3600 / 60), seconds % 60];
+    const clock = parts.map(part => String(part).padStart(2, '0')).join(':');
+    return days ? days + ':' + clock : clock;
+  }
+
+  function updateClocks(now = Date.now()) {
+    for (const {launch, row, clock} of activeRows) {
+      let phase;
+      let label;
+      if (launch.estado === 'cancelada' || launch.estado === 'exitosa') {
+        phase = 'closed';
+        label = launch.estado === 'cancelada' ? 'Ventana cancelada' : 'Ventana exitosa';
+      } else if (now >= launch.end) {
+        phase = 'closed';
+        label = 'Ventana cerrada';
+      } else if (now < launch.start) {
+        phase = 'before';
+        label = 'T− ' + formatDuration(Math.ceil((launch.start - now) / 1000));
+      } else if (now - launch.start < 1000) {
+        phase = 'open';
+        label = 'T = 0';
+      } else {
+        phase = 'open';
+        label = 'T+ ' + formatDuration(Math.floor((now - launch.start) / 1000));
+      }
+      if (row.dataset.phase !== phase) row.dataset.phase = phase;
+      if (clock.textContent !== label) clock.textContent = label;
+    }
+  }
+
+  function renderGroup() {
+    const [group, flights] = pages[pageIndex];
+    heading.textContent = 'Salón ' + group;
+    subtitle.textContent = 'GAMMA · ' + formatDate.format(flights[0].start) + ' · Hora de Sinaloa';
+    table.replaceChildren();
+    activeRows = flights.map(launch => {
+      const team = teams?.equipo(group, launch.number);
+      const slot = formatTime.format(launch.start) + '–' + formatTime.format(launch.end);
+      const row = document.createElement('tr');
+
+      const teamCell = document.createElement('th');
+      teamCell.scope = 'row';
+      const teamLabel = document.createElement('div');
+      teamLabel.className = 'airport-team';
+      const logo = document.createElement('img');
+      logo.src = team?.logo || 'assets/rocket-tec-oficial.png';
+      logo.alt = '';
+      logo.width = 64;
+      logo.height = 64;
+      const identity = document.createElement('div');
+      const teamLink = document.createElement('a');
+      teamLink.href = launch.pagina || 'ventanas/' + launch.nombre + '.html';
+      teamLink.textContent = team?.nombre || 'Equipo ' + launch.number;
+      const compactTime = document.createElement('span');
+      compactTime.className = 'airport-compact-time';
+      compactTime.textContent = slot;
+      identity.append(teamLink, compactTime);
+      teamLabel.append(logo, identity);
+      teamCell.append(teamLabel);
+
+      const scheduleCell = document.createElement('td');
+      scheduleCell.className = 'airport-schedule';
+      scheduleCell.textContent = slot;
+      const clock = document.createElement('td');
+      clock.className = 'airport-time';
+      row.append(teamCell, scheduleCell, clock);
+      table.append(row);
+      return {launch, row, clock};
+    });
+    updateClocks();
+  }
+
+  function restartRotation() {
+    clearInterval(rotationTimer);
+    if (!paused && !board.hidden) {
+      rotationTimer = setInterval(() => changeGroup(1), rotationDelay);
+    }
+  }
+
+  function changeGroup(step) {
+    pageIndex = (pageIndex + step + pages.length) % pages.length;
+    renderGroup();
+  }
+
+  function moveManually(step) {
+    changeGroup(step);
+    restartRotation();
+  }
+
+  open.addEventListener('click', () => {
+    home.hidden = true;
+    board.hidden = false;
+    renderGroup();
+    restartRotation();
+    clockTimer = setInterval(updateClocks, 1000);
+    heading.focus();
+  });
+
+  document.getElementById('airport-close').addEventListener('click', () => {
+    clearInterval(rotationTimer);
+    clearInterval(clockTimer);
+    board.hidden = true;
+    home.hidden = false;
+    open.focus();
+  });
+
+  document.getElementById('airport-prev').addEventListener('click', () => moveManually(-1));
+  document.getElementById('airport-next').addEventListener('click', () => moveManually(1));
+  pause.addEventListener('click', () => {
+    paused = !paused;
+    pause.textContent = paused ? 'Reanudar rotación' : 'Pausar rotación';
+    restartRotation();
+  });
+
+  open.hidden = false;
+})();
