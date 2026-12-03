@@ -88,20 +88,47 @@ function loadRecords(){
 function publish(root=ROOT){
   if(root!==ROOT)throw Error('La publicación solo puede ejecutarse desde la raíz configurada.');
   const paths=listZipFiles(INPUT_DIR);
-  if(!paths.length){console.log('No hay ZIP pendientes en bitacoras/entradas/.');return {published:0,duplicates:0};}
-  const items=paths.map(inspectPackage),records=loadRecords(),byId=new Map(records.map(record=>[record.id,record]));
-  const seen=new Map();let duplicates=0;
+  if(!paths.length){console.log('No hay ZIP pendientes en bitacoras/entradas/.');return {published:0,duplicates:0,rejected:0};}
+  const records=loadRecords(),byId=new Map(records.map(record=>[record.id,record]));
+  const pending=new Map(),items=[];
+  let rejected=0,duplicates=0;
 
-  // Se valida el lote completo antes de escribir o retirar cualquier archivo.
-  for(const item of items){
-    const previous=seen.get(item.record.id);
-    if(previous){
-      if(previous.hash!==item.hash)throw Error(`El lote contiene dos ZIP diferentes con el mismo ID ${item.record.id}.`);
-      item.decision='duplicate';duplicates++;continue;
+  function reject(filePath,error){
+    rejected++;
+    console.warn(`PENDIENTE ${path.basename(filePath)}: ${error.message}`);
+  }
+
+  for(const filePath of paths){
+    let item;
+    try{
+      item=inspectPackage(filePath);
+      const existing=byId.get(item.record.id);
+      if(existing){
+        item.decision=duplicateDecision(existing,item.hash);
+        items.push(item);
+        duplicates++;
+        continue;
+      }
+    }catch(error){
+      reject(filePath,error);
+      continue;
     }
-    seen.set(item.record.id,item);
-    item.decision=duplicateDecision(byId.get(item.record.id),item.hash);
-    if(item.decision==='duplicate')duplicates++;
+    if(!pending.has(item.record.id))pending.set(item.record.id,[]);
+    pending.get(item.record.id).push(item);
+  }
+
+  // Si dos entregas nuevas comparten ID pero difieren, ninguna tiene prioridad.
+  for(const [id,group] of pending){
+    if(group.some(item=>item.hash!==group[0].hash)){
+      const error=Error(`Hay varios ZIP con el mismo ID ${id} y contenido diferente.`);
+      for(const item of group)reject(item.filePath,error);
+      continue;
+    }
+    group.forEach((item,index)=>{
+      item.decision=index===0?'new':'duplicate';
+      if(index>0)duplicates++;
+      items.push(item);
+    });
   }
 
   let published=0;
@@ -117,11 +144,13 @@ function publish(root=ROOT){
       console.log(`PUBLICADA ${item.record.folio} -> ${entry.pagina}`);
     }else console.log(`DUPLICADA ${item.record.folio} -> omitida`);
   }
-  records.sort((a,b)=>(a.fecha+'T'+a.hora+a.id).localeCompare(b.fecha+'T'+b.hora+b.id));
-  fs.writeFileSync(REGISTRY,registrySource(records),'utf8');
+  if(published){
+    records.sort((a,b)=>(a.fecha+'T'+a.hora+a.id).localeCompare(b.fecha+'T'+b.hora+b.id));
+    fs.writeFileSync(REGISTRY,registrySource(records),'utf8');
+  }
   for(const item of items)fs.unlinkSync(item.filePath);
-  console.log(`Resultado: ${published} publicada(s), ${duplicates} duplicada(s).`);
-  return {published,duplicates};
+  console.log(`Resultado: ${published} publicada(s), ${duplicates} duplicada(s), ${rejected} pendiente(s).`);
+  return {published,duplicates,rejected};
 }
 
 if(require.main===module){try{publish();}catch(error){console.error('ERROR:',error.message);process.exitCode=1;}}
