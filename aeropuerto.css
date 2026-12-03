@@ -105,6 +105,17 @@
   background: #163d68;
 }
 
+.launch-navigation .launch-history {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.launch-navigation .launch-history:focus-visible {
+  outline: 3px solid #ffd388;
+  outline-offset: 2px;
+}
+
+.launch-navigation .launch-history,
 .launch-navigation #airport-open {
   width: auto;
   height: auto;
