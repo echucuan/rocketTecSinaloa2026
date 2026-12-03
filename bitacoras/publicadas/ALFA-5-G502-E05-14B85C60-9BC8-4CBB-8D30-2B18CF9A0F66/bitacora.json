@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "14b85c60-9bc8-4cbb-8d30-2b18cf9a0f66",
+  "folio": "ALFA-5-G502-E05-R14b85c60-9bc8-4cbb-8d30-2b18cf9a0f66",
+  "campus": "Sinaloa",
+  "ventana": "ALFA-5",
+  "creada": "2026-12-02T21:49:38.812Z",
+  "actualizada": "2026-12-02T22:03:36.447Z",
+  "datos": {
+    "grupo": "502",
+    "equipo": "05",
+    "fecha": "2026-11-13",
+    "hora": "10:54",
+    "version": "PLA",
+    "masa": "49",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "2",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado parcialmente",
+    "trayectoria": "Presentó giros u oscilaciones",
+    "paracaidas": "No se desplegó",
+    "sensor": "Sí",
+    "altura": "26",
+    "modelo_sensor": "ESTES",
+    "observaciones": "El cohete despego correctamente, sin embargo a los pocos metros de altura presento giros en su propio eje, llegando al punto máximo y aterrizando directo con la ojiva. Presento raspon en la ojiva, y leves quemaduras en el paracaídas.",
+    "nombre_equipo": "TALE",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

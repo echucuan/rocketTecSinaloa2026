@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "ed50cf44-0ba3-4144-bb59-5a23ad038853",
+  "folio": "BETA-2-G501-E05-Red50cf44-0ba3-4144-bb59-5a23ad038853",
+  "campus": "Sinaloa",
+  "ventana": "BETA-2",
+  "creada": "2026-12-02T14:40:30.197Z",
+  "actualizada": "2026-12-02T14:50:27.955Z",
+  "datos": {
+    "grupo": "501",
+    "equipo": "05",
+    "fecha": "2026-11-27",
+    "hora": "11:18",
+    "version": "PLA AERO",
+    "masa": "43.1",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "1",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó parcialmente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "Se elevó verticalmente, el cohete terminó en buen estado y recuperamos completamente todo, le paracaídas se quemó un poco",
+    "explicacion": "Tuvimos un buen diseño, pero nos faltó poner mejor el papel para que no se queme el paracaídas.",
+    "mejora": "Para el próximo intento colocaría mejor el papel y la masa, para que no le pase nada al paracaídas.",
+    "nombre_equipo": "TEC NOVA",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

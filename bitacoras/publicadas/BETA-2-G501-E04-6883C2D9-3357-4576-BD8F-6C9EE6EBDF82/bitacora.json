@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "6883c2d9-3357-4576-bd8f-6c9ee6ebdf82",
+  "folio": "BETA-2-G501-E04-R6883c2d9-3357-4576-bd8f-6c9ee6ebdf82",
+  "campus": "Sinaloa",
+  "ventana": "BETA-2",
+  "creada": "2026-12-02T14:33:30.112Z",
+  "actualizada": "2026-12-02T14:41:13.257Z",
+  "datos": {
+    "grupo": "501",
+    "equipo": "04",
+    "fecha": "2026-11-27",
+    "hora": "11:01",
+    "version": "PLA AERO",
+    "masa": "13.9",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "2",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "",
+    "paracaidas": "No se desplegó",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "El cohete despego de manera correcta, no cambio su dirección durante el vuelo, nuestro unico problema es que no aseguramos bien el porta motor al cuerpo del cohete y eso hizo que se desprendiera en lugar de la ojiva.",
+    "explicacion": "La razón de que nuestro cohete haya despegado de manera correcta es porque el cm y cp estaban en perfecto equilibrio, en caso de la base fue por error nuestro que no se aseguro bien.",
+    "mejora": "Aseguraremos bien la base para evitar ese problema y asi el paracaidas pueda ser expulsado correctamente.",
+    "nombre_equipo": "SKYLINE",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

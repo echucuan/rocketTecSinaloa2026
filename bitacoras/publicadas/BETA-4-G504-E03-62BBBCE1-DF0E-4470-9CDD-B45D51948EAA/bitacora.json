@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "62bbbce1-df0e-4470-9cdd-b45d51948eaa",
+  "folio": "BETA-4-G504-E03-R62bbbce1-df0e-4470-9cdd-b45d51948eaa",
+  "campus": "Sinaloa",
+  "ventana": "BETA-4",
+  "creada": "2026-12-02T18:31:15.540Z",
+  "actualizada": "2026-12-02T18:45:04.827Z",
+  "datos": {
+    "grupo": "504",
+    "equipo": "03",
+    "fecha": "2026-12-02",
+    "hora": "11:20",
+    "version": "PLA AERO",
+    "masa": "33.9",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "1",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Se desvió lateralmente",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "pues cual cohete salió de la base, si se movió ligeramente hacia atras, aun manteniendose en la cancha, se abrio el paraidas muy bien y el cohete no sufrió ningún daño.",
+    "explicacion": "La masa era la adecuada en comparación con el primer lanzamiento; gracias al aire, al centro de masa sí se logró que cayera dentro de la cancha.",
+    "mejora": "para el próximo intento cambiaríamos un alerón que no estaba en su 100% e intentaremos mantener igual lo demás.",
+    "nombre_equipo": "ECLIPSE",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.jpg"
+}

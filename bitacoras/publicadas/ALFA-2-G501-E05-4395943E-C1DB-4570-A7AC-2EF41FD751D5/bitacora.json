@@ -1,0 +1,29 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "4395943e-c1db-4570-a7ac-2ef41fd751d5",
+  "folio": "ALFA-2-G501-E05-R4395943e-c1db-4570-a7ac-2ef41fd751d5",
+  "campus": "Sinaloa",
+  "ventana": "ALFA-2",
+  "creada": "2026-12-02T14:38:35.369Z",
+  "actualizada": "2026-12-02T14:55:24.984Z",
+  "datos": {
+    "grupo": "501",
+    "equipo": "05",
+    "fecha": "2026-11-11",
+    "hora": "07:43",
+    "version": "PLA",
+    "masa": "53",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "2",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Se desvió lateralmente",
+    "paracaidas": "No se desplegó",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "Se observo que le cohete su trayectoria fue parabólica, no llego a su altura deseada para que el paracaídas pudiera desplegarse, ademas que el motor llego a quemar el paracaídas y la base del cohete. ",
+    "nombre_equipo": "TEC NOVA",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

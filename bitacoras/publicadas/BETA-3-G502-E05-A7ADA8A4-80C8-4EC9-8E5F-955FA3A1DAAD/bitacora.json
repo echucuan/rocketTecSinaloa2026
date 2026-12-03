@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "a7ada8a4-80c8-4ec9-8e5f-955fa3a1daad",
+  "folio": "BETA-3-G502-E05-Ra7ada8a4-80c8-4ec9-8e5f-955fa3a1daad",
+  "campus": "Sinaloa",
+  "ventana": "BETA-3",
+  "creada": "2026-12-02T22:06:56.184Z",
+  "actualizada": "2026-12-02T22:13:33.012Z",
+  "datos": {
+    "grupo": "502",
+    "equipo": "05",
+    "fecha": "2026-12-01",
+    "hora": "11:05",
+    "version": "PLA AERO",
+    "masa": "36.7",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "1",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó parcialmente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "El cohete despego correctamente, presentando un leve temblor conforme aumentaba de altura, llegó a su punto máximo, he intento despegar el paracaídas, fallando en el intento. ",
+    "explicacion": "El centro de presión permitio que el cohete iniciara su trayetoria sin problemas, sin embargo, al contar con un paracaídas largo a base de tela, el acomodo que este tuvo dentro del cohete dificultaron su extracción.",
+    "mejora": "Cambiariamos el material y tamaño del paracaídas para asegurar que este se pueda desplegar.",
+    "nombre_equipo": "TALE",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "04d1fdb7-0110-47af-a320-c30a5fc53806",
+  "folio": "BETA-3-G504-E05-R04d1fdb7-0110-47af-a320-c30a5fc53806",
+  "campus": "Sinaloa",
+  "ventana": "BETA-3",
+  "creada": "2026-12-02T17:19:56.085Z",
+  "actualizada": "2026-12-02T17:44:21.400Z",
+  "datos": {
+    "grupo": "504",
+    "equipo": "05",
+    "fecha": "2026-12-01",
+    "hora": "09:30",
+    "version": "PLA AERO",
+    "masa": "",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "3",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Se desvió lateralmente",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "Despego de manera correcta pero debido al viento se desvió, se nos olvidó poner la masa del sensor y el viento hizo que el paracaídas con la ojiva cayera en un arbol, no hubo daños ni de paracaídas ni en la ojiva ni en el cuerpo solamente en una aleta que se rompió ",
+    "explicacion": "El centro de masa y centro de presión estaban muy cercanos debido a que la masa se concentró más cerca de la base de lo esperado. Esto porque no se agregó la masa del sensor en la ojiva, y provocó una desviación. También vimos que las condiciones climáticas influyeron en la recuperación del paracaídas y ojiva que tenía menos masa de la que consideramos inicialmente.",
+    "mejora": "Agregaríamos la masa del sensor y arreglaríamos la aleta rota, porque así se comprobaría la altura y se lograría un desplazamiento más vertical",
+    "nombre_equipo": "APOLO 5",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

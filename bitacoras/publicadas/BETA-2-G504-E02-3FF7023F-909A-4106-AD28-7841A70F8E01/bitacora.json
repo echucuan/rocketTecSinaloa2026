@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "3ff7023f-909a-4106-ad28-7841a70f8e01",
+  "folio": "BETA-2-G504-E02-R3ff7023f-909a-4106-ad28-7841a70f8e01",
+  "campus": "Sinaloa",
+  "ventana": "BETA-2",
+  "creada": "2026-12-03T02:31:57.857Z",
+  "actualizada": "2026-12-03T02:34:21.233Z",
+  "datos": {
+    "grupo": "504",
+    "equipo": "02",
+    "fecha": "2026-11-27",
+    "hora": "09:02",
+    "version": "PLA",
+    "masa": "40.3",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "2",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "El cohete salió de la base y ascendió principalmente vertical, al llegar al apogeo, el paracaídas salió del cohete y se desplegó correctamente, el paracaídas comenzó a descender y giró varias veces durante el descenso, el paracaídas cayo después de un descenso suave. Se rompió uno de los alerones de PLA Aero que utilizamos. El paracaídas no sufrió quemaduras.",
+    "explicacion": "El cohete salió correctamente y con una dirección vertical ya que poseía alerones que ayudaran a dirigir su dirección. El paracaídas salió correctamente y no se quemó ya que la expulsión fue correcta y llevaba papel ignífugo suficiente. Al caer ser rompió un alerón ya que el cohete se elevó mucho y cayo de lado. ",
+    "mejora": "Agregar la plastilina que simula el peso del sensor para que el lanzamiento sea mas realista.\nUtilizar el portamotor y la ojiva de PLA Aero para poder simular un lanzamiento final. ",
+    "nombre_equipo": "BLUE LAUNCH",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

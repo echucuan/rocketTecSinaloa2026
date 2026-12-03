@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "08dc1a00-4105-4148-a0ac-29289ed942c4",
+  "folio": "BETA-2-G502-E01-R08dc1a00-4105-4148-a0ac-29289ed942c4",
+  "campus": "Sinaloa",
+  "ventana": "BETA-2",
+  "creada": "2026-12-02T20:20:32.766Z",
+  "actualizada": "2026-12-02T20:40:16.688Z",
+  "datos": {
+    "grupo": "502",
+    "equipo": "01",
+    "fecha": "2026-11-27",
+    "hora": "12:50",
+    "version": "PLA",
+    "masa": "52.7",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "2",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Presentó giros u oscilaciones",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "A pesar de que a la mitad del recorrido presentó ligeras oscilaciones, se corrigió.",
+    "explicacion": "Porque al usar un cuerpo de PLA, la simulación no aplicaba, ya que la posición del centro de masa era diferente.",
+    "mejora": "Usar todo el cuerpo de PLA AERO.",
+    "nombre_equipo": "TECATEX AEROSPACE",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

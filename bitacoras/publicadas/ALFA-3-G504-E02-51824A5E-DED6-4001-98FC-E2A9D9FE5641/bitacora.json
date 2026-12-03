@@ -1,0 +1,29 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "51824a5e-ded6-4001-98fc-e2a9d9fe5641",
+  "folio": "ALFA-3-G504-E02-R51824a5e-ded6-4001-98fc-e2a9d9fe5641",
+  "campus": "Sinaloa",
+  "ventana": "ALFA-3",
+  "creada": "2026-12-03T00:24:22.856Z",
+  "actualizada": "2026-12-03T00:28:42.616Z",
+  "datos": {
+    "grupo": "504",
+    "equipo": "02",
+    "fecha": "2026-11-11",
+    "hora": "10:15",
+    "version": "PLA",
+    "masa": "45",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "3",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "Recuperado completo",
+    "trayectoria": "Se desvió lateralmente",
+    "paracaidas": "Se desplegó completamente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "El cohete despego y salió de la base, al salir, comenzó a girar y se desvió hacia un lado pero continuó ascendiendo, el paracaídas se desplegó poco después de llegar al apogeo. El paracaídas se abrió y a pesar de recibir quemaduras leves, permitió un descenso suave. No hubieron daños aparentes al cohete, el paracaídas quedo inutilizable debido a las quemaduras.",
+    "nombre_equipo": "BLUE LAUNCH",
+    "autorizacion_foto": "Sin fotografía"
+  },
+  "foto": null,
+  "logo": "logo-equipo.png"
+}

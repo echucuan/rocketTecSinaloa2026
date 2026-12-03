@@ -1,0 +1,29 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "934d2d1a-59d2-4cb0-988a-7aaf6690ac43",
+  "folio": "ALFA-3-G504-E02-R934d2d1a-59d2-4cb0-988a-7aaf6690ac43",
+  "campus": "Sinaloa",
+  "ventana": "ALFA-3",
+  "creada": "2026-12-02T19:57:53.124Z",
+  "actualizada": "2026-12-03T00:24:15.391Z",
+  "datos": {
+    "grupo": "504",
+    "equipo": "02",
+    "fecha": "2026-11-11",
+    "hora": "10:15",
+    "version": "PLA",
+    "masa": "50",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "3",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "No recuperado",
+    "trayectoria": "Se desvió lateralmente",
+    "paracaidas": "No se desplegó",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "El cohete salió disparado con muy poco impulso debido al gran peso que tenía, además, debido a la falta de aletas, presentó una muy clara y gran curvatura durante su trayecto. Asimismo, hubo un mal acomodo del paracaídas, pues al ser un paracaídas de papel tan grande, fue difícil introducirlo sin que quedara demasiado ajustado para que alcanzara a salir, lo cual fue lo ocurrido, donde el paracaídas no fue capaz de salir expulsado.",
+    "nombre_equipo": "BLUE LAUNCH",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}

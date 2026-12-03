@@ -16,6 +16,90 @@
     "archivo_sha256": "12ee141870d0d60f8afa77c7f635b9f41d8e6892308a5a360efdd50c59631b7a"
   },
   {
+    "id": "1c72db17-75a2-4d00-b0ef-67e0873c7ff8",
+    "ventana": "ALFA-1",
+    "grupo": "501",
+    "equipo": "01",
+    "nombre": "ROCKET",
+    "fecha": "2026-11-10",
+    "hora": "10:36",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Se desvió lateralmente",
+    "pagina": "publicadas/ALFA-1-G501-E01-1C72DB17-75A2-4D00-B0EF-67E0873C7FF8/index.html",
+    "archivo_sha256": "acf4329854880273f6f84be2dfac5820c6b8fd4b9dd34427a55e901b277c4ebd"
+  },
+  {
+    "id": "3af788b2-fff7-4c55-80be-d41f25411b10",
+    "ventana": "ALFA-2",
+    "grupo": "501",
+    "equipo": "01",
+    "nombre": "ROCKET",
+    "fecha": "2026-11-11",
+    "hora": "07:34",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Presentó giros u oscilaciones",
+    "pagina": "publicadas/ALFA-2-G501-E01-3AF788B2-FFF7-4C55-80BE-D41F25411B10/index.html",
+    "archivo_sha256": "c4d745397a6a787a132504831c35b3d4069d4b1fbf713950813d983714a83c4e"
+  },
+  {
+    "id": "4395943e-c1db-4570-a7ac-2ef41fd751d5",
+    "ventana": "ALFA-2",
+    "grupo": "501",
+    "equipo": "05",
+    "nombre": "TEC NOVA",
+    "fecha": "2026-11-11",
+    "hora": "07:43",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Se desvió lateralmente",
+    "pagina": "publicadas/ALFA-2-G501-E05-4395943E-C1DB-4570-A7AC-2EF41FD751D5/index.html",
+    "archivo_sha256": "eade04bc89506da44b6faa58685f96d403d1beb78d06b641cebb08685dd04546"
+  },
+  {
+    "id": "51824a5e-ded6-4001-98fc-e2a9d9fe5641",
+    "ventana": "ALFA-3",
+    "grupo": "504",
+    "equipo": "02",
+    "nombre": "BLUE LAUNCH",
+    "fecha": "2026-11-11",
+    "hora": "10:15",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Se desvió lateralmente",
+    "pagina": "publicadas/ALFA-3-G504-E02-51824A5E-DED6-4001-98FC-E2A9D9FE5641/index.html",
+    "archivo_sha256": "63d23229880fa596e8dcee99baf66903e3f54c9be816330646d21116483bd64f"
+  },
+  {
+    "id": "934d2d1a-59d2-4cb0-988a-7aaf6690ac43",
+    "ventana": "ALFA-3",
+    "grupo": "504",
+    "equipo": "02",
+    "nombre": "BLUE LAUNCH",
+    "fecha": "2026-11-11",
+    "hora": "10:15",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Se desvió lateralmente",
+    "pagina": "publicadas/ALFA-3-G504-E02-934D2D1A-59D2-4CB0-988A-7AAF6690AC43/index.html",
+    "archivo_sha256": "d07e69ee6bd0417b3d8306d5d87ab66d320fc1ae405004f8397c4115c076cf40"
+  },
+  {
+    "id": "1412d874-2793-4e58-8578-7fb9d27747af",
+    "ventana": "ALFA-2",
+    "grupo": "504",
+    "equipo": "02",
+    "nombre": "BLUE LAUNCH",
+    "fecha": "2026-11-11",
+    "hora": "10:20",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Se desvió lateralmente",
+    "pagina": "publicadas/ALFA-2-G504-E02-1412D874-2793-4E58-8578-7FB9D27747AF/index.html",
+    "archivo_sha256": "b3cfeea75319b79368f70db001f72f629427b8d0e41271a70d35c244bd0725e5"
+  },
+  {
     "id": "02f7179b-9be0-4896-9d7d-ba7760ecab84",
     "ventana": "ALFA-2",
     "grupo": "502",
@@ -113,6 +197,20 @@
     "archivo_sha256": "6bdeab31120fa6f8e36bf0b5bdb859db7dd1f902c2c4d723849a61b61ef1569a"
   },
   {
+    "id": "14b85c60-9bc8-4cbb-8d30-2b18cf9a0f66",
+    "ventana": "ALFA-5",
+    "grupo": "502",
+    "equipo": "05",
+    "nombre": "TALE",
+    "fecha": "2026-11-13",
+    "hora": "10:54",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Presentó giros u oscilaciones",
+    "pagina": "publicadas/ALFA-5-G502-E05-14B85C60-9BC8-4CBB-8D30-2B18CF9A0F66/index.html",
+    "archivo_sha256": "fbd7e0bc4fc6b38515514edbaa342e7960195d397904ffc56560dfaee78eb4f2"
+  },
+  {
     "id": "40e33191-e5d9-4f33-83c2-7787763351bc",
     "ventana": "BETA-1",
     "grupo": "503",
@@ -155,6 +253,20 @@
     "archivo_sha256": "9b7e5baeeef9f913f9a2810a5ed9310ccffd94eaa3d30d242a0ec1f9e7235493"
   },
   {
+    "id": "3ff7023f-909a-4106-ad28-7841a70f8e01",
+    "ventana": "BETA-2",
+    "grupo": "504",
+    "equipo": "02",
+    "nombre": "BLUE LAUNCH",
+    "fecha": "2026-11-27",
+    "hora": "09:02",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-2-G504-E02-3FF7023F-909A-4106-AD28-7841A70F8E01/index.html",
+    "archivo_sha256": "caca866490823626cca4688deb15885609fa5f735ba5e3bb47bad4f0429bebca"
+  },
+  {
     "id": "467a0961-5256-44c8-a0ba-46dd6781d25b",
     "ventana": "BETA-2",
     "grupo": "504",
@@ -183,6 +295,20 @@
     "archivo_sha256": "9f03e3781f19ddd0eb2cdad78f1f94181535b36040b13eaed9f9281cedc3ebfd"
   },
   {
+    "id": "f5cab83c-21b3-4c23-9ae7-d14f5eb9e8af",
+    "ventana": "BETA-2",
+    "grupo": "501",
+    "equipo": "02",
+    "nombre": "CIMA",
+    "fecha": "2026-11-27",
+    "hora": "10:41",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-2-G501-E02-F5CAB83C-21B3-4C23-9AE7-D14F5EB9E8AF/index.html",
+    "archivo_sha256": "562679b21a9bf5dd10491a78f3a6606921da7c010a955189c9f574889a0fae6a"
+  },
+  {
     "id": "89c102cc-efad-4357-87a5-6a27c7855715",
     "ventana": "BETA-2",
     "grupo": "503",
@@ -195,6 +321,34 @@
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-2-G503-E01-89C102CC-EFAD-4357-87A5-6A27C7855715/index.html",
     "archivo_sha256": "a02cafe70bcae05bac99c49c5e098098e30c53f659e1444a3c5d80550778452e"
+  },
+  {
+    "id": "6883c2d9-3357-4576-bd8f-6c9ee6ebdf82",
+    "ventana": "BETA-2",
+    "grupo": "501",
+    "equipo": "04",
+    "nombre": "SKYLINE",
+    "fecha": "2026-11-27",
+    "hora": "11:01",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Trayectoria no declarada",
+    "pagina": "publicadas/BETA-2-G501-E04-6883C2D9-3357-4576-BD8F-6C9EE6EBDF82/index.html",
+    "archivo_sha256": "9bc06a99f91bc2c64ffe2dcb40b76e858b772935d71edd115aafa16c81c20503"
+  },
+  {
+    "id": "ed50cf44-0ba3-4144-bb59-5a23ad038853",
+    "ventana": "BETA-2",
+    "grupo": "501",
+    "equipo": "05",
+    "nombre": "TEC NOVA",
+    "fecha": "2026-11-27",
+    "hora": "11:18",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-2-G501-E05-ED50CF44-0BA3-4144-BB59-5A23AD038853/index.html",
+    "archivo_sha256": "c93f28e5fce5cf86f6bdd02eb118086c1c7f86c19fed2dac8b4403186aa3f5f2"
   },
   {
     "id": "5151dc75-b5e1-4fb3-84c9-9e35d012e274",
@@ -211,6 +365,34 @@
     "archivo_sha256": "c5ed3ebb06b9f12348465f562b1a3bb9c5e9efee6f66f5903208fb42012a0879"
   },
   {
+    "id": "08dc1a00-4105-4148-a0ac-29289ed942c4",
+    "ventana": "BETA-2",
+    "grupo": "502",
+    "equipo": "01",
+    "nombre": "TECATEX AEROSPACE",
+    "fecha": "2026-11-27",
+    "hora": "12:50",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Presentó giros u oscilaciones",
+    "pagina": "publicadas/BETA-2-G502-E01-08DC1A00-4105-4148-A0AC-29289ED942C4/index.html",
+    "archivo_sha256": "058b2bf375dbbd23b0354ad6bbbb433570723b45ee759a4aae6b533927aaa43e"
+  },
+  {
+    "id": "04d1fdb7-0110-47af-a320-c30a5fc53806",
+    "ventana": "BETA-3",
+    "grupo": "504",
+    "equipo": "05",
+    "nombre": "APOLO 5",
+    "fecha": "2026-12-01",
+    "hora": "09:30",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Se desvió lateralmente",
+    "pagina": "publicadas/BETA-3-G504-E05-04D1FDB7-0110-47AF-A320-C30A5FC53806/index.html",
+    "archivo_sha256": "f81706dbef865a1b3a2120f56821e27bd583820c5e2f65148ceacf6cab380b8e"
+  },
+  {
     "id": "a60da5f8-1ccc-4f9a-a589-592b10cd0ea3",
     "ventana": "BETA-3",
     "grupo": "502",
@@ -223,6 +405,48 @@
     "trayectoria": "Principalmente vertical",
     "pagina": "publicadas/BETA-3-G502-E03-A60DA5F8-1CCC-4F9A-A589-592B10CD0EA3/index.html",
     "archivo_sha256": "1445c27c6cc8feda02b8592a84e993dfac1eb6583383bd4007e8206e3be3db86"
+  },
+  {
+    "id": "02f95db1-4950-44db-b0ef-5768a96cdc23",
+    "ventana": "BETA-3",
+    "grupo": "501",
+    "equipo": "04",
+    "nombre": "SKYLINE",
+    "fecha": "2026-12-01",
+    "hora": "10:50",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-3-G501-E04-02F95DB1-4950-44DB-B0EF-5768A96CDC23/index.html",
+    "archivo_sha256": "d79c944ac5a9357e3b67c2715300b6e044edb76f0def5942fe32e9232903e1eb"
+  },
+  {
+    "id": "a7ada8a4-80c8-4ec9-8e5f-955fa3a1daad",
+    "ventana": "BETA-3",
+    "grupo": "502",
+    "equipo": "05",
+    "nombre": "TALE",
+    "fecha": "2026-12-01",
+    "hora": "11:05",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "pagina": "publicadas/BETA-3-G502-E05-A7ADA8A4-80C8-4EC9-8E5F-955FA3A1DAAD/index.html",
+    "archivo_sha256": "4e7f1f8f8df9da987ca453b993344d6e80f51eb10c71a463735dd75a844aa741"
+  },
+  {
+    "id": "62bbbce1-df0e-4470-9cdd-b45d51948eaa",
+    "ventana": "BETA-4",
+    "grupo": "504",
+    "equipo": "03",
+    "nombre": "ECLIPSE",
+    "fecha": "2026-12-02",
+    "hora": "11:20",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Se desvió lateralmente",
+    "pagina": "publicadas/BETA-4-G504-E03-62BBBCE1-DF0E-4470-9CDD-B45D51948EAA/index.html",
+    "archivo_sha256": "ba89dcea19565e4389f20b6bc7c5c87eb4677bcba533b1ea8f863ea764a9ca8a"
   }
 ];
   root.ROCKET_FLIGHTS=registros;

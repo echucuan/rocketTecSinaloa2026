@@ -1,0 +1,31 @@
+{
+  "schema": "rocket-tec-bitacora/1",
+  "id": "f5cab83c-21b3-4c23-9ae7-d14f5eb9e8af",
+  "folio": "BETA-2-G501-E02-Rf5cab83c-21b3-4c23-9ae7-d14f5eb9e8af",
+  "campus": "Sinaloa",
+  "ventana": "BETA-2",
+  "creada": "2026-12-02T14:40:05.851Z",
+  "actualizada": "2026-12-02T17:35:00.370Z",
+  "datos": {
+    "grupo": "501",
+    "equipo": "02",
+    "fecha": "2026-11-27",
+    "hora": "10:41",
+    "version": "PLA AERO",
+    "masa": "42.2",
+    "motor": "Estes A10-3T",
+    "motores_restantes": "2",
+    "resultado": "Encendió y salió de la base",
+    "recuperacion": "No recuperado",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó parcialmente",
+    "sensor": "No se utilizó sensor",
+    "observaciones": "Cuando despegó se elevó de manera principalemente recta, no se desvió significativamente durante el trayecto de subida, en los instantes finales se desvió ligeramente hacia la derecha y cuando explotó el cohete arriba en el cielo, el paraguas salió sin complicaciones, mas sin embargo, en el momento en el que el motor explotó, el paracaídas se quemo un poco por el centro del paracaídas a causa de la propia flama del motor, por tal suceso el paracaídas se quedo un poco pegado así mismo, por ende, no se desplego correctamente y cayó de manera rápida mas sin embargo no brusca, el paracaídas cayó dentro del campo de futbol. Independientemente de eso, todos los materiales del cohete se pudieron recuperar sin muchos problemas, tanto la ojiva, el portamotor, la opalina, el paracaídas, los alerones, etc. Pues estos cayeron dentro de la cancha de futbol, así que no fue problema, a excepción del papel ignifugo pues este se quemó y quedo obsoleto. En general fue un lanzamiento parcialmente exitoso, pues el cohete voló muy bien y agarró una buena altura, pero el paracaídas sufrió daños en la estructura de este",
+    "explicacion": "El porque del que unas cosas hayan fallado fue por falta de experimentación previa sobre el papel retardante que usamos además de falta de pruebas sobre la resistencia del paracaídas, además de que en nuestra primera prueba, hicimos las cosas de manera acelerada, aunque independientemente de eso, en las simulaciones nos aseguramos de hacer el modelo del cohete lo mas parecido posible y que saliera todo bien sin ninguna alerta dentro del simulador, la ojiva y los alerones funcionaron a la perfección. ",
+    "mejora": "Colocar el papel ignifugo de mejor manera, en vez de hacelo bolita antes de meterlo, comprimirlo un poco, meterlo y despues empujarlo de manera que no quede espacio para que el fuego pase hacia el paracaídas, hacer el paracaídas otra vez usando medidas un poco mas grandes, meterlo de mejor manera y usar unos hilos diferentes a los usados.",
+    "nombre_equipo": "CIMA",
+    "autorizacion_foto": "Confirmada por quien elaboró la bitácora"
+  },
+  "foto": "foto-grupal.jpg",
+  "logo": "logo-equipo.png"
+}
