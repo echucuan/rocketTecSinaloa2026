@@ -7,8 +7,8 @@
   <title>Rocket Tec Sinaloa · Tx Innovación 2026</title>
   <meta name="description" content="Recursos de la ponencia de Edgar Alonso Chucuan Martínez sobre modelación física, simulación e inteligencia artificial en Rocket Tec Sinaloa.">
   <link rel="icon" href="../assets/rocket-tec-oficial.png">
-  <link rel="stylesheet" href="foro.css">
-  <link rel="preload" href="vuelo.webp" as="image">
+  <link rel="stylesheet" href="foro.css?v=emblema">
+  <link rel="preload" href="espacio.webp" as="image">
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -42,11 +42,14 @@
   <main>
     <section class="hero" aria-labelledby="title">
       <div class="wrap">
+        <img class="emblem" src="../assets/rocket-tec-oficial.png" alt="Rocket Tec Sinaloa 2026" width="320" height="320" fetchpriority="high">
+        <button class="projected-qr" aria-controls="share-dialog" aria-haspopup="dialog" aria-label="Ampliar código QR de la ponencia">
+          <img src="qr.svg" alt="QR para abrir los recursos del foro" width="225" height="225">
+        </button>
         <p class="event">Foro de Transferencia de Innovación Educativa 2026</p>
         <h1 id="title">Rocket Tec Sinaloa</h1>
         <p class="subtitle">Modelación física, simulación e inteligencia artificial<br class="desktop"> para predecir y validar el vuelo de un cohete.</p>
         <div class="speaker">
-          <img src="../assets/rocket-tec-oficial.png" alt="Rocket Tec Sinaloa 2026" width="60" height="60">
           <div><strong>Edgar Alonso Chucuan Martínez</strong>
           <p>F1025B · Leyes del movimiento y de conservación</p></div>
         </div>
@@ -112,10 +115,12 @@
     const dialog = document.querySelector('#share-dialog');
     const copy = document.querySelector('#copy');
     const address = document.querySelector('#address');
-    document.querySelector('#share').onclick = () => {
+    function showShareDialog() {
       copy.textContent = 'Copiar enlace';
       dialog.showModal();
-    };
+    }
+    document.querySelector('#share').onclick = showShareDialog;
+    document.querySelector('.projected-qr').onclick = showShareDialog;
     dialog.onclick = event => {
       const rect = dialog.getBoundingClientRect();
       if (event.clientX < rect.left || event.clientX > rect.right ||
