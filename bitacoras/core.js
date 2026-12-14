@@ -68,7 +68,10 @@
       const flags=v.getUint16(p+6,true),method=v.getUint16(p+8,true),len=v.getUint32(p+18,true),n=v.getUint16(p+26,true),extra=v.getUint16(p+28,true),start=p+30+n+extra;
       if(method!==0||(flags&9)||start+len>bytes.length)throw Error('Abre el ZIP original generado por la bitácora, sin recomprimirlo.');
       const name=dec.decode(bytes.slice(p+30,p+30+n));
-      if(!['bitacora.json','reporte.html','foto-grupal.jpg','logo-equipo.png','logo-equipo.jpg'].includes(name)||files[name])throw Error('Contenido del paquete no reconocido.');
+      const manifest=['bitacora.json','reporte.html','foto-grupal.jpg','logo-equipo.png','logo-equipo.jpg',
+        'foto-grupal-antes.jpg','foto-grupal-despues.jpg','foto-altimetro.jpg'];
+      const flightVideo=/^(?:despegue-camara-lenta|vuelo-completo)\.(?:mp4|mov|m4v|webm|avi|mkv|3gp|mpeg|mpg|ogv)$/.test(name);
+      if((!manifest.includes(name)&&!flightVideo)||files[name])throw Error('Contenido del paquete no reconocido.');
       const data=bytes.slice(start,start+len);if(crc32(data)!==v.getUint32(p+14,true))throw Error('Archivo dañado.');
       files[name]=data;p=start+len;
     }
