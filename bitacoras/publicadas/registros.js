@@ -522,6 +522,23 @@
     "recuperacion": "Recuperado completo"
   },
   {
+    "id": "82651c01-c26f-40c9-9fe4-ccd84408457e",
+    "ventana": "GAMMA-503-02",
+    "grupo": "503",
+    "equipo": "02",
+    "nombre": "OSIRIS",
+    "fecha": "2026-12-04",
+    "hora": "08:24",
+    "prueba": false,
+    "resultado": "Encendió y salió de la base",
+    "trayectoria": "Principalmente vertical",
+    "paracaidas": "Se desplegó completamente",
+    "recuperacion": "Recuperado completo",
+    "dano_paracaidas": "Sin quemaduras observadas",
+    "pagina": "publicadas/GAMMA-503-02-G503-E02-82651C01-C26F-40C9-9FE4-CCD84408457E/index.html",
+    "archivo_sha256": "fe302c81c4c5d84f7b536e1cb87e952fdcaf3b5f95ca99b6d182707159e9d0fa"
+  },
+  {
     "id": "a1b4c65b-de9e-4774-b76c-6e6158b75c0c",
     "ventana": "GAMMA-502-01",
     "grupo": "502",
