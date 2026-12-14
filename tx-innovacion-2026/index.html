@@ -1,19 +1,135 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tx Innovación 2026 · Rocket Tec Sinaloa</title><link rel="stylesheet" href="estilos.css"></head><body><header><div class="wrap"><strong>Tec de Monterrey · Campus Sinaloa</strong><span>Tx Innovación 2026</span></div></header>
-<main class="wrap"><section class="hero"><div><p class="eyebrow">F1025B · Transferencia de innovación educativa</p>
-<h1>Rocket Tec Sinaloa</h1><p>La física hace una predicción. El vuelo la pone a prueba.</p></div>
-<img src="https://echucuan.github.io/rpl/brand/rocket-tec.png" alt="Emblema Rocket Tec Sinaloa 2026" width="155" height="155"></section>
-<div class="grid">
-<section class="card"><h2>El reto y su evaluación</h2><p>Diez semanas de trabajo, del primer paracaídas a la validación experimental. Consulta las instrucciones de Canvas.</p>
-<div class="actions"><a href="reto.html">Ver el reto</a><a href="entregable.html">Ver el entregable final</a></div></section>
-<section class="card rocky"><small>Desarrollado con Claude Code</small><h2>Rocket Physics Lab y Rocky</h2><p>Simulador para conectar la física, las ecuaciones y las gráficas del vuelo. Rocky acompaña a los estudiantes y responde preguntas sobre el modelo y el uso del simulador.</p>
-<div class="actions"><a href="https://echucuan.github.io/rpl/#inicio" target="_blank" rel="noopener">Abrir simulador y probar Rocky ↗</a><a href="https://github.com/echucuan/rpl" target="_blank" rel="noopener">Repositorio RPL ↗</a></div></section>
-<section class="card"><h2>Lanzamientos y bitácoras</h2><p>Explora la operación del reto y los registros públicos de los vuelos.</p>
-<div class="actions"><a href="../bitacoras/lanzamientos.html">Ver bitácoras de vuelo</a><a href="../">Abrir sitio oficial</a><a href="https://github.com/echucuan/rocketTecSinaloa2026" target="_blank" rel="noopener">Repositorio Rocket Tec ↗</a></div></section>
-<section class="card"><h2>Reportes IMRaD completos</h2><p>Consulta los reportes finales de dos equipos.</p>
-<div class="actions"><a href="imrad-501-equipo-01.pdf" target="_blank" rel="noopener">Grupo 501 · Equipo 01 · PDF</a><a href="imrad-502-equipo-03.pdf" target="_blank" rel="noopener">Grupo 502 · Equipo 03 · PDF</a></div></section></div>
-<p class="closing">Cierre en vivo · Resultados de uso de RPL y Rocky</p></main>
-<footer><nav class="wrap" aria-label="Recursos de consulta"><a href="programa-tie-2026.pdf" target="_blank" rel="noopener">Programa TIE · PDF</a>
-
-<span>Edgar Chucuan</span></nav></footer></body></html>
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06162e">
+  <title>Rocket Tec Sinaloa · Tx Innovación 2026</title>
+  <meta name="description" content="Recursos de la ponencia de Edgar Alonso Chucuan Martínez sobre modelación física, simulación e inteligencia artificial en Rocket Tec Sinaloa.">
+  <link rel="icon" href="../assets/rocket-tec-oficial.png">
+  <link rel="stylesheet" href="foro.css">
+  <link rel="preload" href="vuelo.webp" as="image">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="pdf" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5Zm0 0v6h5M9 12h6m-6 4h5"/></symbol>
+    <symbol id="qr" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4m-7 1v3h3m4-7v1m0 5v1"/></symbol>
+    <symbol id="book" viewBox="0 0 32 32"><path d="M16 8C12 5 7 5 2 6v20c5-1 10-1 14 2 4-3 9-3 14-2V6c-5-1-10-1-14 2v20M7 12l5 1m-5 4 5 1m13-6-5 1m5 4-5 1"/></symbol>
+    <symbol id="lab" viewBox="0 0 32 32"><rect x="2" y="4" width="28" height="20" rx="2"/><path d="M11 29h10m-5-5v5M6 17l5-5 5 5 8-9m-4 0h4v4"/></symbol>
+    <symbol id="rocket" viewBox="0 0 32 32"><path d="M8 17C13 9 20 2 30 2c0 10-7 17-15 22l-7-7ZM9 16H2l5-6 8-1m1 14v7l6-5 1-8M7 22l-4 5m7-2-3 4"/><circle cx="21" cy="11" r="3.3"/></symbol>
+    <symbol id="report" viewBox="0 0 32 32"><path d="M20 2H6v28h21V9l-7-7Zm0 0v8h7M11 24h11m-10-4v-3m5 3v-8m5 8v-5"/></symbol>
+    <symbol id="chart" viewBox="0 0 32 32"><path d="M4 4v23h25M11 21v-7m7 7V6m7 15V10"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7a5 5 0 1 1 10 0v3m-5 5v2"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap top">
+      <div class="identity">
+        <img src="../assets/tec-monterrey-blanco.png" alt="Tecnológico de Monterrey" width="180" height="56">
+        <span>Campus Sinaloa</span>
+      </div>
+      <nav aria-label="Foro">
+        <a href="programa-tie-2026.pdf" target="_blank" rel="noopener" aria-label="Programa TIE en PDF">
+          <svg aria-hidden="true"><use href="#pdf"/></svg> Programa TIE
+        </a>
+        <button id="share" aria-haspopup="dialog" aria-controls="share-dialog">
+          <svg aria-hidden="true"><use href="#qr"/></svg> <span>Compartir</span><span class="mobile">QR</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap">
+        <p class="event">Foro de Transferencia de Innovación Educativa 2026</p>
+        <h1 id="title">Rocket Tec Sinaloa</h1>
+        <p class="subtitle">Modelación física, simulación e inteligencia artificial<br class="desktop"> para predecir y validar el vuelo de un cohete.</p>
+        <div class="speaker">
+          <img src="../assets/rocket-tec-oficial.png" alt="Rocket Tec Sinaloa 2026" width="60" height="60">
+          <div><strong>Edgar Alonso Chucuan Martínez</strong>
+          <p>F1025B · Leyes del movimiento y de conservación</p></div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap resources">
+      <div class="columns">
+        <section>
+          <svg class="icon" aria-hidden="true"><use href="#book"/></svg>
+          <h2>El reto</h2>
+          <p>Diez semanas para pasar de las pruebas del paracaídas a la predicción del vuelo.</p>
+          <div class="links">
+            <a href="reto.html">Descripción del reto<svg aria-hidden="true"><use href="#next"/></svg></a>
+            <a href="entregable.html">Entregable y rúbrica<svg aria-hidden="true"><use href="#next"/></svg></a>
+          </div>
+        </section>
+        <section>
+          <svg class="icon" aria-hidden="true"><use href="#lab"/></svg>
+          <h2>Rocket Physics Lab</h2>
+          <p>En este simulador creado con Claude Code, <strong>Rocky</strong> ayuda a interpretar las gráficas de vuelo.</p>
+          <div class="links">
+            <a href="https://echucuan.github.io/rpl/#inicio" target="_blank" rel="noopener">Simulador y Rocky<svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a href="https://github.com/echucuan/rpl" target="_blank" rel="noopener">Repositorio RPL<svg aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </section>
+        <section>
+          <svg class="icon" aria-hidden="true"><use href="#rocket"/></svg>
+          <h2>Lanzamientos</h2>
+          <p>Compara la altura que predijo cada equipo con la que registró el altímetro.</p>
+          <div class="links">
+            <a href="../bitacoras/lanzamientos.html" target="_blank" rel="noopener">Bitácoras de vuelo<svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a href="../" target="_blank" rel="noopener">Sitio oficial del reto<svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a href="https://github.com/echucuan/rocketTecSinaloa2026" target="_blank" rel="noopener">Repositorio Rocket Tec<svg aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </section>
+        <section>
+          <svg class="icon" aria-hidden="true"><use href="#report"/></svg>
+          <h2>Reportes IMRaD</h2>
+          <p>Dos informes completos sobre los resultados de vuelo y los límites del modelo.</p>
+          <div class="links">
+            <a href="imrad-501-equipo-01.pdf" target="_blank" rel="noopener">Grupo 501 · Equipo 01 <span>PDF</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a href="imrad-502-equipo-03.pdf" target="_blank" rel="noopener">Grupo 502 · Equipo 03 <span>PDF</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </section>
+      </div>
+      <a class="results" href="https://echucuan.github.io/rpl/#datos" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true"><use href="#chart"/></svg>
+        <strong>Resultados de uso de RPL y Rocky</strong>
+        <span><svg aria-hidden="true"><use href="#lock"/></svg>Requiere clave de administrador</span>
+        <svg aria-hidden="true"><use href="#external"/></svg>
+      </a>
+    </div>
+  </main>
+  <dialog id="share-dialog" aria-labelledby="share-title">
+    <form method="dialog"><button aria-label="Cerrar">×</button></form>
+    <h2 id="share-title">Rocket Tec Sinaloa</h2>
+    <p>Escanea el código para abrir los recursos del foro.</p>
+    <img src="qr.svg" alt="Código QR de la portada de Tx Innovación 2026" width="360" height="360">
+    <a id="address" href="https://echucuan.github.io/rocketTecSinaloa2026/tx-innovacion-2026/">echucuan.github.io/rocketTecSinaloa2026/tx-innovacion-2026/</a>
+    <button id="copy" aria-live="polite">Copiar enlace</button>
+  </dialog>
+  <script>
+    const dialog = document.querySelector('#share-dialog');
+    const copy = document.querySelector('#copy');
+    const address = document.querySelector('#address');
+    document.querySelector('#share').onclick = () => {
+      copy.textContent = 'Copiar enlace';
+      dialog.showModal();
+    };
+    dialog.onclick = event => {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right ||
+          event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    };
+    copy.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(address.href);
+        copy.textContent = 'Enlace copiado';
+      } catch {
+        window.getSelection().selectAllChildren(address);
+        copy.textContent = 'Copia el enlace seleccionado';
+      }
+    };
+  </script>
+</body>
+</html>
