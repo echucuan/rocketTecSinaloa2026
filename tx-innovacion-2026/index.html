@@ -9,8 +9,10 @@
   <link rel="icon" href="../assets/rocket-tec-oficial.png">
   <link rel="stylesheet" href="foro.css?v=emblema">
   <link rel="preload" href="espacio.webp" as="image">
+  <link rel="stylesheet" href="guia.css">
+  <script src="guia.js" defer></script>
 </head>
-<body>
+<body id="portada">
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
     <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
     <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
@@ -72,6 +74,7 @@
           <p>En este simulador creado con Claude Code, <strong>Rocky</strong> ayuda a interpretar las gráficas de vuelo.</p>
           <div class="links">
             <a href="https://echucuan.github.io/rpl/#inicio" target="_blank" rel="noopener">Simulador y Rocky<svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a class="guide-entry" href="#como-construi-rpl">Cómo construí RPL<svg aria-hidden="true"><use href="#next"/></svg></a>
             <a href="https://github.com/echucuan/rpl" target="_blank" rel="noopener">Repositorio RPL<svg aria-hidden="true"><use href="#external"/></svg></a>
           </div>
         </section>
@@ -102,6 +105,206 @@
         <svg aria-hidden="true"><use href="#external"/></svg>
       </a>
     </div>
+    <article class="guide" id="como-construi-rpl" aria-labelledby="guide-title">
+      <nav class="guide-nav" aria-label="Recorrido de la ponencia">
+        <div class="wrap">
+          <a href="#portada">↑ Portada</a>
+          <a href="#como-construi-rpl">Vibe coding</a>
+          <a href="#mapa">Mapa interactivo</a>
+          <a href="#bloques">Simulador</a>
+          <a href="#rocky">Rocky</a>
+          <a href="#pregunta">Una pregunta</a>
+          <a href="#metricas">Métricas</a>
+          <a href="#herramientas">Herramientas</a>
+          <a href="#primera">Tu primera versión</a>
+        </div>
+      </nav>
+      <div class="guide-intro">
+        <div class="wrap">
+          <h2 id="guide-title">Cómo construí RPL con <em>vibe coding</em>, y cómo tú también puedes</h2>
+          <p>Cualquier profesor puede crear sus propias herramientas educativas. No necesitas ser programador para empezar: necesitas saber qué quieres enseñar.</p>
+        </div>
+      </div>
+      <section class="wrap chapter">
+        <div class="pair">
+          <div>
+            <h3>¿Qué construí?</h3>
+            <p>Desarrollé Rocket Physics Lab Sinaloa (RPL), un simulador web de cohetes, para mis alumnos de preparatoria del Tecnológico de Monterrey, Campus Sinaloa. Se abre en el navegador, sin instalaciones ni cuentas.</p>
+            <a class="text-link" href="https://echucuan.github.io/rpl/" target="_blank" rel="noopener">Abrir Rocket Physics Lab ↗</a>
+          </div>
+          <div>
+            <h3>¿Cómo lo construí?</h3>
+            <p>Conversé con Claude Code, el asistente de programación de Anthropic. Yo describía con mis palabras qué necesitaba y la IA escribía el código. A esta forma de crear programas se le llama <em>vibe coding</em>.</p>
+            <p>Como profesor, definí el reto, la metodología, el experimento de laboratorio y las reglas. También probé cada versión y decidí qué publicar.</p>
+          </div>
+        </div>
+        <div class="motion-group">
+          <div class="segment-head"><h3>De la idea a la siguiente versión</h3><button class="motion-toggle" type="button">Pausar ciclo</button></div>
+          <ol class="flow cycle">
+            <li>Describo</li><li>La IA construye</li><li>Pruebo</li><li>Corrijo</li><li>Repito <span aria-hidden="true">↻</span></li>
+          </ol>
+        </div>
+        <h3>Dos usos de la inteligencia artificial</h3>
+        <div class="pair roles">
+          <div><small>Durante el desarrollo · Claude Code</small><h4>El ayudante en el taller</h4><p>Lo usé para construir el simulador. Los alumnos no usan Claude Code en RPL.</p></div>
+          <div><small>Durante la clase · API de Claude</small><h4>Rocky, el copiloto del alumno</h4><p>Desde el chat de RPL, Rocky consulta el simulador y explica sus resultados con ayuda de Claude.</p></div>
+        </div>
+      </section>
+      <section id="mapa" class="tinted">
+        <div class="wrap chapter">
+          <h3>¿Qué ocurre dentro de RPL?</h3>
+          <p>Selecciona una pieza del mapa para conocer su función.</p>
+          <div class="architecture">
+            <div class="map">
+              <button data-node="student">Alumno</button>
+              <span class="connection">↓</span>
+              <button data-node="browser" aria-pressed="true">Navegador del alumno<small>Interfaz · Motor de física · Datos · Herramientas de Rocky</small></button>
+              <span class="connection">↓ Preguntas a Rocky y métricas de uso</span>
+              <button data-node="worker">Cloudflare Worker<small>Clave · Instrucciones · Límites con KV</small></button>
+              <div class="branches">
+                <div><span class="connection">↕</span><button data-node="claude">API de Claude</button></div>
+                <div><span class="connection">↓</span><button data-node="database">Cloudflare D1<small>Métricas</small></button><span class="connection">↓</span><button data-node="panel">Panel del profesor</button></div>
+              </div>
+              <h4>Publicación del simulador</h4>
+              <div class="pipeline"><button data-node="code">Código</button><span>→</span><button data-node="tests">Pruebas automáticas</button><span>→</span><button data-node="pages">Página en GitHub Pages</button></div>
+            </div>
+            <aside class="explain" aria-live="polite" aria-atomic="true">
+              <small>Dentro del navegador</small><h4>El laboratorio del alumno</h4>
+              <p>Aquí se muestra la interfaz, se guarda el diseño y se calcula el vuelo. Las herramientas de Rocky también se ejecutan aquí.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <section class="wrap chapter" id="bloques">
+        <h3>Cómo se construye el simulador</h3>
+        <div class="lesson">
+          <div><small>01 · Pedagogía</small><h4>Los cimientos</h4></div>
+          <div><p>Primero decidí qué recorrido haría el alumno para pasar de una observación a una decisión de diseño.</p>
+            <ol class="method"><li><strong>Física</strong>Entender el fenómeno.</li><li><strong>Matemáticas</strong>Escribir las ecuaciones.</li><li><strong>Computación</strong>Resolverlas con la computadora.</li><li><strong>Ingeniería</strong>Tomar una decisión de diseño.</li></ol>
+          </div>
+        </div>
+        <div class="lesson">
+          <div><small>02 · Interfaz</small><h4>El tablero de un avión</h4></div>
+          <div><p>Como en un tablero, el alumno ve lo que necesita en cada paso. Recorre <strong>Motor → Cohete → Estabilidad → El vuelo → Simulaciones</strong>. En «El vuelo» encuentra lecciones para cada una de las cuatro fases.</p><p>Puede explorar gráficas interactivas, consultar fórmulas y código en MATLAB, y comparar la simulación con datos reales.</p></div>
+        </div>
+        <div class="lesson">
+          <div><small>03 · Motor de física</small><h4>Un laboratorio dentro de la computadora</h4></div>
+          <div><p>Al cambiar el diseño, el navegador vuelve a calcular el vuelo. El modelo considera la atmósfera, el empuje, el arrastre, el paracaídas y la estabilidad. Supone un vuelo vertical sin viento.</p>
+            <div class="equation" aria-label="Masa por cambio de velocidad respecto al tiempo igual a empuje menos arrastre menos peso"><i>m</i> <span><i>dv</i><i>dt</i></span> = empuje − arrastre − peso</div>
+            <p>La computadora resuelve la ecuación paso a paso para calcular cómo cambia la velocidad.</p>
+            <small>Integración numérica de Runge-Kutta de 4.º orden · Estabilidad por el método de Barrowman</small>
+          </div>
+        </div>
+        <div class="lesson">
+          <div><small>04 · Datos del alumno</small><h4>Un cuaderno de laboratorio personal</h4></div>
+          <div><p>El diseño queda guardado en el navegador del alumno. Puede descargarlo como archivo y conservar su propia copia. Para guardar el diseño no necesita cuenta ni contraseña.</p></div>
+        </div>
+        <div class="lesson">
+          <div><small>05 · Publicación</small><h4>Control de calidad antes de entregar</h4></div>
+          <div><p>Cada versión pasa por pruebas automáticas. Si todas se cumplen, la página se publica automáticamente. Si alguna falla, la publicación se detiene.</p><small>Pruebas con Vitest · Publicación en GitHub Pages</small></div>
+        </div>
+      </section>
+      <section id="rocky" class="tinted">
+        <div class="wrap chapter">
+          <small>06 · Claude Haiku y su API</small>
+          <h3>Rocky, el copiloto del alumno</h3>
+          <p>Una API es como una ventanilla por la que un programa le hace preguntas a otro. Para que Rocky pueda conversar con el alumno, intervienen tres piezas.</p>
+          <div class="trio">
+            <div><h4>El navegador</h4><p>Contiene el chat, el simulador y las herramientas que consultan el diseño o prueban cambios.</p></div>
+            <div><h4>El intermediario</h4><p>Guarda la clave secreta de la API, elige el modelo, define instrucciones y herramientas, y aplica los límites.</p><small>Servidor propio · Cloudflare Worker</small></div>
+            <div><h4>Claude</h4><p>Interpreta la pregunta, solicita la herramienta que necesita y redacta la respuesta.</p><small>API de Claude · Claude Haiku</small></div>
+          </div>
+          <div class="pair">
+            <div><h4>¿Qué le pedí a Rocky?</h4><p>Sus instrucciones definen quién es, cómo explicar con la metodología del curso, cómo calcula el simulador y cómo se usa la aplicación.</p><p>Debe guiar con pistas, abstenerse de hacer tareas o reportes, evitar inventar cifras del cohete, limitarse al curso y cuidar la seguridad.</p></div>
+            <div><h4>¿Qué puede consultar?</h4><ol class="plain"><li>El diseño del cohete y el resultado del vuelo.</li><li>Una simulación con un cambio en una copia, para conservar el diseño original del alumno.</li><li>La lección o pantalla abierta en ese momento.</li></ol><small>Las tres herramientas se ejecutan en el navegador del alumno.</small></div>
+          </div>
+          <p class="takeaway"><strong>El motor de física calcula los números. La IA los pide y los explica.</strong> Rocky puede equivocarse al interpretar los resultados. Conviene contrastar su explicación con el modelo.</p>
+        </div>
+      </section>
+      <section class="wrap chapter" id="pregunta">
+        <h3>El viaje de una pregunta</h3>
+        <div class="journey">
+          <blockquote>“¿Qué pasa si hago las aletas más grandes?”</blockquote>
+          <div class="actors"><span>Alumno</span><span>Navegador</span><span>Intermediario</span><span>Claude</span></div>
+          <div class="step-info" aria-live="polite" aria-atomic="true">
+            <small id="step-label"></small><p id="step-text"></p>
+          </div>
+          <progress max="8" value="1" aria-label="Avance de la pregunta"></progress>
+          <div class="step-controls"><button type="button" id="prev-step">Anterior</button><button type="button" id="next-step">Siguiente</button></div>
+        </div>
+        <p>Cada intercambio con Claude pasa por el servidor intermediario. Una pregunta puede requerir hasta <strong>5 vueltas</strong>. Los ocho pasos de esta explicación incluyen las acciones del alumno y del navegador.</p>
+        <div class="facts"><div><strong>8 preguntas</strong>por minuto y por alumno</div><div><strong>40 preguntas</strong>al día por alumno</div><div><strong>≈ 0.001 USD</strong>por pregunta, estimación sin medición directa</div></div>
+      </section>
+      <section id="metricas" class="tinted">
+        <div class="wrap chapter">
+          <small>07 · Métricas de uso con Cloudflare</small>
+          <h3>Una bitácora de clase que se llena sola, sin nombres</h3>
+          <div class="trio">
+            <div><h4>El intermediario</h4><p>Recibe las preguntas a Rocky y los registros de uso.</p><small>Cloudflare Workers</small></div>
+            <div><h4>La base de datos</h4><p>Conserva las métricas que después consulto como profesor.</p><small>Cloudflare D1</small></div>
+            <div><h4>Los contadores</h4><p>Llevan la cuenta diaria para aplicar el límite de preguntas.</p><small>Cloudflare KV</small></div>
+          </div>
+          <div class="motion-group">
+            <div class="segment-head"><h4>Cómo viaja la información</h4><button class="motion-toggle" type="button">Pausar flujo</button></div>
+            <ol class="flow metrics-flow">
+              <li><strong>El simulador registra</strong>Acumula la actividad y la envía cada minuto, y al ocultar o cerrar la página.</li>
+              <li><strong>El servidor revisa</strong>El Worker verifica los registros y los guarda en D1.</li>
+              <li><strong>Si se usa Rocky</strong>Guarda también la pregunta, la respuesta, las herramientas, el consumo de IA y el tiempo de respuesta.</li>
+              <li><strong>El profesor consulta</strong>Una clave protege el acceso al panel privado.</li>
+            </ol>
+          </div>
+          <div class="pair">
+            <div><h4>Qué se registra</h4><p>Tiempo activo en cada pantalla, visitas, clics, cambios en campos, uso de Rocky y si se leyó cada respuesta.</p><p>Cada navegador recibe un identificador al azar. Si el alumno usa Rocky, se asocia su grupo. El chat avisa que se guardan las preguntas sin nombre.</p></div>
+            <div><h4>Qué puedo consultar</h4><p>Uso por grupo, día, hora y pantalla, funciones más utilizadas y preguntas repetidas. La IA agrupa los temas e indica el nivel de la taxonomía de Bloom.</p><p>El panel permite descargar datos en CSV y ver el saldo estimado de la IA.</p><a class="text-link" href="https://echucuan.github.io/rpl/#datos" target="_blank" rel="noopener">Panel del profesor · Requiere clave ↗</a></div>
+          </div>
+          <p class="takeaway">Según la documentación del proyecto, el uso de un grupo cabe en el plan gratuito de Cloudflare. El consumo de la API de Claude se paga por separado.</p>
+        </div>
+      </section>
+      <section class="wrap chapter" id="herramientas">
+        <h3>Las herramientas que usé</h3>
+        <p>No hace falta dominar esta lista para empezar. Cada herramienta resuelve una necesidad concreta.</p>
+        <dl class="toolbox">
+          <div><dt>Claude Code</dt><dd>Crear el programa conversando con la IA.</dd></div>
+          <div><dt>TypeScript y React</dt><dd>Construir las pantallas.</dd></div>
+          <div><dt>Node.js y Vite</dt><dd>Ejecutar y empaquetar la aplicación.</dd></div>
+          <div><dt>Chart.js</dt><dd>Trazar las gráficas.</dd></div>
+          <div><dt>KaTeX</dt><dd>Mostrar las fórmulas.</dd></div>
+          <div><dt>Vitest</dt><dd>Ejecutar las pruebas automáticas.</dd></div>
+          <div><dt>GitHub y GitHub Pages</dt><dd>Gestionar versiones y publicar la página.</dd></div>
+          <div><dt>API de Claude</dt><dd>Dar a Rocky la capacidad de conversar.</dd></div>
+          <div><dt>Cloudflare Workers, KV y D1</dt><dd>Gestionar el servidor, los límites y las métricas.</dd></div>
+          <div><dt>ThrustCurve.org</dt><dd>Obtener la curva certificada del motor.</dd></div>
+        </dl>
+        <h3>Cómo evolucionó RPL en 2026</h3>
+        <ol class="timeline">
+          <li><strong>22 de octubre</strong>Primera versión con física y lecciones.</li>
+          <li><strong>27 de octubre</strong>Publicación en internet.</li>
+          <li><strong>1 de noviembre</strong>Experimento del cohete de agua, actualmente cerrado a los alumnos.</li>
+          <li><strong>12 al 14 de noviembre</strong>Calificación del vuelo e incorporación de Rocky.</li>
+          <li><strong>15 al 17 de noviembre</strong>Diseño paso a paso y registro de métricas.</li>
+          <li><strong>18 al 25 de noviembre</strong>Ajustes y descarga de gráficas.</li>
+        </ol>
+      </section>
+      <section class="tinted" id="primera">
+        <div class="wrap chapter">
+          <h3>Tú también puedes crear tu primera herramienta</h3>
+          <ol class="start">
+            <li>Elige un concepto que a tus alumnos les cueste trabajo.</li>
+            <li>Explica a la IA, con tus palabras, qué quieres que vean y hagan.</li>
+            <li>Pide una versión pequeña, como una calculadora, una gráfica interactiva o un quiz.</li>
+            <li>Pruébala como si fueras alumno.</li>
+            <li>Pide correcciones, una a la vez.</li>
+            <li>Verifica los resultados antes de llevarla al salón.</li>
+          </ol>
+          <p>Empieza con algo pequeño. Tu experiencia docente le da valor a la herramienta. La IA se equivoca y tú revisas lo que produce. Evita compartir datos personales de alumnos con la IA y considera que algunas herramientas y el uso de una API tienen costo.</p>
+        </div>
+      </section>
+      <footer class="guide-end"><div class="wrap">
+        <p>Cualquier profesor puede crear sus propias herramientas educativas. No necesitas ser programador para empezar: necesitas saber qué quieres enseñar.</p>
+        <h3>No necesitas ser programador para empezar. Si sabes explicarlo en clase, puedes empezar a construirlo.</h3>
+        <a href="#portada">↑ Volver a la portada</a>
+      </div></footer>
+    </article>
   </main>
   <dialog id="share-dialog" aria-labelledby="share-title">
     <form method="dialog"><button aria-label="Cerrar">×</button></form>

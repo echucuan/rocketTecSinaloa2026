@@ -1,0 +1,126 @@
+.guide-entry { background: #eff6ff; padding-inline: 8px !important }
+.guide { font-size: clamp(1rem, 1.22vw, 1.29rem); line-height: 1.55; color: #273f5c; border-top: 1px solid var(--rule) }
+.guide .wrap { max-width: 1250px }
+.guide section[id], .guide #pregunta { scroll-margin-top: 58px }
+.guide-nav { position: sticky; top: 0; z-index: 2; background: white; border-bottom: 1px solid var(--rule); color: #104682 }
+.guide-nav .wrap { display: flex; justify-content: space-between; gap: 25px; padding: 0; min-height: 54px; overflow-x: auto; white-space: nowrap; font-size: .92rem }
+.guide-nav a { display: block; padding: 12px 0 }
+.guide-nav a:first-child { font-weight: 750 }
+.guide-intro, .guide-end { color: white; background: linear-gradient(90deg,#051c3aee,#051933aa),url('espacio.webp') center / cover }
+.guide-intro .wrap, .guide-end .wrap { padding-block: clamp(44px, 5vw, 90px) }
+.guide h2 { font-size: clamp(2.1rem,4vw,4.2rem); max-width: 26ch; text-wrap: balance; line-height: 1.1 }
+.guide-intro p, .guide-end p { font-size: clamp(1.1rem,1.65vw,1.7rem); max-width: 68ch; color: #deedff; margin-top: 24px }
+.guide-end { text-align: center }
+.guide-end p { margin: 0 auto }
+.guide-end h3 { max-width: 36ch; margin: 32px auto; color: white; text-wrap: balance }
+.guide-end a { text-decoration: underline; text-underline-offset: 5px }
+.tinted { background: #f2f6fc }
+.chapter { padding-block: clamp(40px,4vw,78px) }
+.guide h3, .guide h4 { margin: 0 0 .45em; line-height: 1.16; color: var(--navy); letter-spacing: -.032em; text-wrap: balance }
+.guide h3 { font-size: clamp(1.65rem,2.45vw,2.8rem) }
+.guide h4 { font-size: clamp(1.3rem,1.65vw,1.9rem) }
+.guide p + p, .guide p + small, .guide .text-link { margin-top: .8em }
+.guide small { display: block; color: #395b85; font-size: .84em; font-weight: 600; margin-bottom: 8px }
+.guide .text-link { display: inline-block; color: var(--blue); font-weight: 650; text-decoration: underline; text-underline-offset: 4px }
+.guide button { border: 1px solid #b5cae4; background: white; color: #094b9e; font-weight: 620; border-radius: 6px; padding: 10px 16px }
+.guide button:hover:not(:disabled) { background: #e6f1ff }
+.guide button:disabled { opacity: .48; cursor: default }
+.pair, .trio, .architecture, .facts { display: grid; gap: clamp(22px,3vw,48px); grid-template-columns: repeat(2,minmax(0,1fr)) }
+.roles, .architecture { margin-top: 26px }
+.trio, .facts { grid-template-columns: repeat(3,minmax(0,1fr)); margin: 32px 0 }
+.roles > div, .trio > div, .facts > div { padding-left: 20px; border-left: 3px solid #4d91e2 }
+.motion-group { margin: clamp(30px,4vw,65px) 0 }
+.segment-head { display: flex; align-items: center; justify-content: space-between; gap: 15px }
+.segment-head :is(h3,h4) { margin: 0 }
+.segment-head .motion-toggle { font-size: .82em; flex: none }
+.flow, .method, .timeline, .start { list-style: none; padding: 0; margin: 20px 0 0 }
+.flow { display: grid; grid-template-columns: repeat(5,1fr); gap: 28px }
+.flow li { background: #edf4fc; border-radius: 7px; position: relative; padding: 20px 12px; text-align: center; font-weight: 620; color: #124575; transition: background .4s,color .4s }
+.flow li:not(:last-child)::after { content: '→'; color: #36679c; position: absolute; width: 28px; right: -28px; top: 50%; transform: translateY(-50%) }
+.metrics-flow { grid-template-columns: repeat(4,1fr) }
+.metrics-flow li { font-weight: 400; text-align: left; padding: 20px; background: #fff; font-size: .92em }
+.metrics-flow strong, .method strong, .facts strong { display: block; margin-bottom: 5px }
+.flow li.active, .guide button[aria-pressed="true"], .actors .active, .guide #next-step { color: white; background: #064eac }
+.guide button[aria-pressed="true"]:hover, .guide #next-step:hover { background: #073978 }
+.architecture { grid-template-columns: 1.35fr 1fr; align-items: start }
+.map { text-align: center; font-size: .93em }
+.map button { display: block; margin: auto; width: 100%; padding: 10px }
+.map > button:first-child { width: 45% }
+.map small { color: inherit; margin: 2px auto 0; font-weight: 450 }
+.connection { display: block; font-size: .88em; line-height: 1.9; color: #385776 }
+.branches { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; position: relative }
+.branches::before { content:''; position:absolute; left:24%; right:24%; top:0; border-top:2px solid #6584a9 }
+.map h4 { margin: 30px 0 14px; font-size: 1.15em }
+.pipeline { display: grid; grid-template-columns: 1fr auto 1.45fr auto 1.5fr; align-items: center; gap: 7px }
+.pipeline button { font-size: .9em; padding: 6px; height: 100% }
+.explain { background: #05234b; color: #e3effe; border-radius: 10px; padding: clamp(22px,2.5vw,45px); position: sticky; top: 75px }
+.explain small { color: #a5d5ff }
+.explain h4 { color: white; font-size: 1.6em }
+.lesson { display: grid; grid-template-columns: 1fr 2.3fr; gap: 35px; border-top: 1px solid var(--rule); padding-block: 30px }
+.lesson:last-child { padding-bottom: 0 }
+.method { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; font-size: .93em }
+.method li { border-top: 3px solid #206cc8; padding-top: 10px }
+.method strong { color: #084889 }
+.equation { display: flex; gap: .32em; align-items: center; justify-content: center; background: #eff5fc; font: 1.3em Georgia,serif; padding: 18px 6px; margin-block: 18px; color: var(--navy) }
+.equation i { display: block }
+.equation i + i { border-top: 1px solid }
+.plain { padding-left: 1.5em; margin: 0 0 10px }
+.plain li { padding-bottom: 8px }
+.plain li::marker { color: var(--blue); font-weight: bold }
+.guide .takeaway { margin-top: 32px; padding: 20px 24px; color: #12396e; border-left: 4px solid var(--blue); background: #dfedff }
+.journey { margin: 24px 0; padding: clamp(18px,3vw,46px); background: #f0f5fb; border-radius: 10px }
+.journey blockquote { margin: 0 0 25px; font-size: 1.5em; font-weight: 640; color: var(--navy); text-align: center; line-height: 1.2; letter-spacing: -.022em }
+.actors { display: grid; grid-template-columns: repeat(4,1fr); gap: 6px }
+.actors span { padding: 10px; background: #dce7f6; text-align: center; border-radius: 5px; font-weight: 600 }
+.step-info { padding-top: 24px; min-height: 9em; font-size: 1.1em }
+.journey progress { width: 100%; accent-color: #0755aa; height: 12px }
+.step-controls { display: flex; justify-content: space-between; margin-top: 14px }
+.facts strong { color: #094e9f; font-size: 1.28em }
+.facts { margin-bottom: 0 }
+.toolbox { display: grid; grid-template-columns: repeat(auto-fit,minmax(205px,1fr)); gap: 12px; margin: 25px 0 55px }
+.toolbox div { background: #f3f7fc; padding: 16px; border: 1px solid var(--rule); border-radius: 6px; font-size: .9em }
+.toolbox dt { color: #064890; font-weight: 660 }
+.toolbox dd { margin: 5px 0 0 }
+.timeline { margin-left: 9px; border-left: 2px solid #b6cff0 }
+.timeline li { position: relative; padding: 0 0 20px 25px; display: grid; grid-template-columns: minmax(220px,26%) auto }
+.timeline li:last-child { padding-bottom: 0 }
+.timeline li::before { content:''; position: absolute; left: -7px; top: .45em; width: 12px; height: 12px; background: #0859b9; border-radius: 50% }
+.start { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 40px; margin: 30px 0; counter-reset: action }
+.start li { counter-increment: action; position: relative; padding-left: 44px; min-height: 36px }
+.start li::before { content: counter(action); position: absolute; left: 0; top: 0; text-align: center; background: #064fad; color: white; width: 32px; line-height: 32px; border-radius: 50%; font-weight: 650 }
+@media(max-width:1000px) {
+  .guide .wrap { width: 92% }
+  .architecture { grid-template-columns: 1.4fr 1fr; gap: 16px }
+  .method { grid-template-columns: 1fr 1fr }
+  .metrics-flow { grid-template-columns: 1fr 1fr }
+  .metrics-flow li:nth-child(2)::after { content: none }
+  .cycle li { display: grid; place-items:center; padding: 15px 6px }
+}
+@media(max-width:760px) {
+  .pair, .architecture, .lesson, .trio, .facts, .flow, .start { grid-template-columns: 1fr }
+  .guide-nav .wrap { font-size: .85rem; gap: 17px }
+  .guide-nav a:first-child { position: sticky; left: 0; background: white; padding-right: 12px }
+  .guide .wrap { width: calc(100% - 36px) }
+  .segment-head { align-items: start; flex-direction: column }
+  .lesson { gap: 6px; padding-block: 20px }
+  .architecture { position: relative }
+  .map { font-size: .9em }
+  .branches { gap: 10px }
+  .explain { position: sticky; bottom: 8px; top: auto; padding: 14px; font-size: .9em; box-shadow: 0 6px 18px #001b3c2b }
+  .explain h4 { font-size: 1.25em }
+  .guide .pipeline button { font-size: .82em; overflow-wrap:anywhere }
+  .flow li:not(:last-child)::after { content: '↓'; top: 100%; left: 50%; transform: translateX(-50%); text-align: center }
+  .cycle li { display: block; padding: 10px }
+  .actors { grid-template-columns: 1fr 1fr; font-size: .86em }
+  .actors span { padding: 9px 2px }
+  .step-info { min-height: 13em; font-size: 1em }
+  .journey blockquote { font-size: 1.3em }
+  .timeline li { display: block }
+  .timeline strong { display: block; color: #084889 }
+  .equation { font-size: clamp(.88rem,4.3vw,1.2rem) }
+  .method { font-size: .87em }
+  .guide .motion-toggle { padding: 8px 12px }
+}
+@media(prefers-reduced-motion:reduce) {
+  .flow li { transition: none }
+}
